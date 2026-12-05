@@ -8,6 +8,7 @@ import {
   Globe,
 } from "lucide-react";
 import { PRODUCT_CATEGORIES } from "@/lib/config/products";
+import { AcceptedPayments } from "@/components/ui/AcceptedPayments";
 
 export function Footer() {
   return (
@@ -164,35 +165,7 @@ export function Footer() {
           <p>© 2026 OdysseyCart. All rights reserved.</p>
 
           {/* Supported Payment Badges */}
-          <div
-            className="flex flex-wrap items-center justify-center gap-2"
-            aria-label="Accepted payment methods"
-          >
-            <span className="h-6 px-2.5 rounded bg-white/6 border border-white/10 flex items-center justify-center text-[10px] font-bold text-white tracking-wider italic">
-              VISA
-            </span>
-            <span className="h-6 px-2.5 rounded bg-white/6 border border-white/10 flex items-center justify-center gap-1.5">
-              <span className="flex -space-x-1">
-                <span className="w-2.5 h-2.5 rounded-full bg-[#EB001B]" />
-                <span className="w-2.5 h-2.5 rounded-full bg-[#F79E1B] opacity-90" />
-              </span>
-              <span className="text-[10px] font-medium text-slate-300">
-                Mastercard
-              </span>
-            </span>
-            <span className="h-6 px-2.5 rounded bg-white/6 border border-white/10 flex items-center justify-center text-[10px] font-bold text-sky-400 tracking-wider">
-              AMEX
-            </span>
-            <span className="h-6 px-2.5 rounded bg-white/6 border border-white/10 flex items-center justify-center text-[10px] font-bold text-slate-200">
-              Pay<span className="text-sky-400">Pal</span>
-            </span>
-            <span className="h-6 px-2.5 rounded bg-white/6 border border-white/10 flex items-center justify-center text-[10px] font-medium text-slate-200">
-              Apple Pay
-            </span>
-            <span className="h-6 px-2.5 rounded bg-white/6 border border-white/10 flex items-center justify-center text-[10px] font-medium text-slate-200">
-              <span className="text-sky-400 font-bold">G</span> Pay
-            </span>
-          </div>
+          <AcceptedPayments variant="dark" className="justify-center" />
 
           <div className="flex items-center gap-6">
             <button className="flex items-center hover:text-white transition-colors">

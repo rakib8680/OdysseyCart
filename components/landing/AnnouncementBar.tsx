@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { X, ChevronLeft, ChevronRight, Sparkles, Truck, ShieldCheck } from "lucide-react";
 import { STORAGE_KEYS } from "@/lib/constants/storage";
+import { STORE_POLICIES } from "@/lib/config/store";
 
 interface Announcement {
   id: string;
@@ -18,25 +19,25 @@ const ANNOUNCEMENTS: Announcement[] = [
   {
     id: "shipping",
     icon: Truck,
-    highlight: "Free Worldwide Express",
-    text: "on all premium orders over $100",
+    highlight: `Free Shipping Over ${STORE_POLICIES.freeShippingThresholdLabel}`,
+    text: `flat ${STORE_POLICIES.standardShippingCostLabel} standard rate below ${STORE_POLICIES.freeShippingThresholdLabel}`,
     linkText: "Shop Now",
     href: "/items",
   },
   {
     id: "new-drop",
     icon: Sparkles,
-    highlight: "New Season 2026",
-    text: "architectural essentials just dropped",
-    linkText: "Explore Drops",
+    highlight: "New Arrivals",
+    text: "latest furniture, audio, and workspace additions",
+    linkText: "View New",
     href: "/items?sort=newest",
   },
   {
     id: "guarantee",
     icon: ShieldCheck,
-    highlight: "Lifetime Warranty",
-    text: "uncompromising craftsmanship with 30-day returns",
-    linkText: "Our Story",
+    highlight: STORE_POLICIES.defaultWarranty,
+    text: `${STORE_POLICIES.returnWindowDays}-day returns on unused items`,
+    linkText: "Learn More",
     href: "/about",
   },
 ];

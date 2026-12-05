@@ -2,6 +2,7 @@
 
 import { Truck, RotateCcw, ShieldCheck, Lock } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { STORE_POLICIES } from "@/lib/config/store";
 
 interface ProductTrustBadgesProps {
   warranty?: string;
@@ -10,9 +11,9 @@ interface ProductTrustBadgesProps {
 }
 
 /**
- * ProductTrustBadges Component (Apple Store Official PDP Style).
- * Clean, borderless vertical list with hairline dividers, circular monochrome icon badges,
- * and high-contrast editorial typography. Zero bulky boxes or card containers.
+ * ProductTrustBadges Component.
+ * Borderless vertical list with hairline dividers displaying verified store
+ * shipping, return, warranty, and checkout policies from STORE_POLICIES.
  */
 export function ProductTrustBadges({
   warranty,
@@ -22,27 +23,26 @@ export function ProductTrustBadges({
   const items = [
     {
       icon: Truck,
-      title: "Free & Fast Delivery",
+      title: `Free Shipping Over ${STORE_POLICIES.freeShippingThresholdLabel}`,
       description:
-        shippingInfo || "Free standard shipping on all orders over $50.",
+        shippingInfo ||
+        `${STORE_POLICIES.standardShippingCostLabel} flat-rate standard shipping on orders under ${STORE_POLICIES.freeShippingThresholdLabel}.`,
     },
     {
       icon: RotateCcw,
-      title: "30-Day Hassle-Free Returns",
-      description:
-        "Return online or in-store within 30 days of delivery for a full refund.",
+      title: `${STORE_POLICIES.returnWindowDays}-Day Returns`,
+      description: `Return unused items in original packaging within ${STORE_POLICIES.returnWindowDays} days for a full refund.`,
     },
     {
       icon: ShieldCheck,
-      title: warranty || "2-Year Quality Warranty",
-      description:
-        "Comprehensive hardware coverage backed by dedicated priority support.",
+      title: warranty || STORE_POLICIES.defaultWarranty,
+      description: "Covers manufacturing and material defects under normal use.",
     },
     {
       icon: Lock,
-      title: "Secure & Encrypted Checkout",
+      title: "Encrypted Checkout",
       description:
-        "Bank-grade 256-bit SSL encryption. We never store your payment credentials.",
+        "Payments are processed securely via Stripe. Card details are never stored on our servers.",
     },
   ];
 

@@ -79,3 +79,20 @@ export const TRUST_PILLARS: TrustPillar[] = [
     description: "Full refund on unused items",
   },
 ];
+
+export interface PaymentMethodBadge {
+  readonly id: string;
+  readonly label: string;
+}
+
+/**
+ * Single Source of Truth (SSOT) for payment networks accepted through Stripe Checkout.
+ * Shared across checkout OrderSummary and storefront Footer.
+ */
+export const ACCEPTED_PAYMENT_METHODS: readonly PaymentMethodBadge[] = [
+  { id: "visa", label: "Visa" },
+  { id: "mastercard", label: "Mastercard" },
+  { id: "amex", label: "Amex" },
+  { id: "discover", label: "Discover" },
+  { id: "stripe", label: "Stripe" },
+];

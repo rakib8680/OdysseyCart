@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { Product } from "@/lib/types/product";
 import { cn } from "@/lib/utils";
+import { STORE_POLICIES } from "@/lib/config/store";
 
 interface ProductAccordionsProps {
   product: Product;
@@ -163,11 +164,13 @@ export function ProductAccordions({
               <Package className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" />
               <div className="text-xs sm:text-sm">
                 <p className="font-semibold text-slate-900">
-                  {product.shippingInfo || "Fast & Tracked Delivery"}
+                  {product.shippingInfo ||
+                    `Free Shipping Over ${STORE_POLICIES.freeShippingThresholdLabel}`}
                 </p>
                 <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
-                  Orders placed before 2 PM EST dispatch same business day.
-                  Real-time tracking number provided upon fulfillment.
+                  Orders under {STORE_POLICIES.freeShippingThresholdLabel} ship
+                  for a flat {STORE_POLICIES.standardShippingCostLabel} rate.
+                  Tracking details are emailed once your order ships.
                 </p>
               </div>
             </div>
@@ -177,11 +180,12 @@ export function ProductAccordions({
               <RotateCcw className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" />
               <div className="text-xs sm:text-sm">
                 <p className="font-semibold text-slate-900">
-                  30-Day Hassle-Free Returns
+                  {STORE_POLICIES.returnWindowDays}-Day Returns
                 </p>
                 <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
-                  Return in original condition within 30 days for a full refund
-                  or easy exchange. Return shipping label included.
+                  Return unused items in original packaging within{" "}
+                  {STORE_POLICIES.returnWindowDays} days for a full refund.
+                  Contact support with your order number to start a return.
                 </p>
               </div>
             </div>
@@ -191,13 +195,11 @@ export function ProductAccordions({
               <ShieldCheck className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" />
               <div className="text-xs sm:text-sm">
                 <p className="font-semibold text-slate-900">
-                  {product.warranty
-                    ? `Official ${product.warranty}`
-                    : "2-Year Quality Protection"}
+                  {product.warranty || STORE_POLICIES.defaultWarranty}
                 </p>
                 <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
-                  Guaranteed against manufacturer defects with access to 24/7
-                  priority support.
+                  Covers manufacturing and material defects under normal use.
+                  Support available {STORE_POLICIES.supportHours}.
                 </p>
               </div>
             </div>

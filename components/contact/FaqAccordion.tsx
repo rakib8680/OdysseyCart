@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ChevronDown, HelpCircle } from "lucide-react";
+import { STORE_POLICIES } from "@/lib/config/store";
 
 interface FaqItem {
   question: string;
@@ -12,33 +13,31 @@ interface FaqItem {
 const FAQ_ITEMS: FaqItem[] = [
   {
     category: "Orders & Shipping",
-    question: "How long will it take to receive my order?",
-    answer:
-      "Standard domestic shipping takes 3–5 business days. Express shipping options (1–2 business days) are available at checkout. Once shipped, you will receive a tracking link via email.",
+    question: "How much does shipping cost and how long does it take?",
+    answer: `Orders of ${STORE_POLICIES.freeShippingThresholdLabel} or more qualify for free standard shipping. Orders under ${STORE_POLICIES.freeShippingThresholdLabel} ship for a flat ${STORE_POLICIES.standardShippingCostLabel} rate. Standard delivery takes 3–5 business days after dispatch.`,
   },
   {
     category: "Orders & Shipping",
     question: "Can I modify or cancel my order after placing it?",
     answer:
-      "Orders are processed quickly to ensure fast delivery. If you need to change your order details or shipping address, please contact our support team immediately. Once an order status is updated to 'Shipped', modifications are no longer possible.",
+      "If you need to change your shipping address or cancel an order, please contact support as soon as possible. Once an order is marked as Shipped, modifications are no longer possible.",
   },
   {
     category: "Returns & Refunds",
     question: "What is your return policy?",
-    answer:
-      "We offer a 30-day hassle-free return policy for all unworn, unused items in original packaging. Simply contact us with your order number to initiate a return shipping label.",
+    answer: `We offer a ${STORE_POLICIES.returnWindowDays}-day return policy for unused items in original packaging. Contact support with your order number to start a return.`,
   },
   {
     category: "Payment & Security",
     question: "Which payment methods do you accept?",
     answer:
-      "We accept all major credit/debit cards (Visa, MasterCard, American Express, Discover) processed securely through Stripe. We never store raw card credentials on our servers.",
+      "We accept major credit and debit cards (Visa, Mastercard, American Express) processed securely through Stripe. We never store raw card details on our servers.",
   },
   {
     category: "Account & Wishlist",
     question: "Do I need an account to place an order?",
     answer:
-      "No, guest checkout is supported. However, creating a free OdysseyCart account allows you to save shipping addresses, track order histories in real time, and curate product wishlists.",
+      "Yes, signing in is required to complete checkout so you can track order status, manage saved shipping addresses, and save items to your wishlist.",
   },
 ];
 

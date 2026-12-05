@@ -10,6 +10,7 @@ import { StarRating } from "@/components/reviews/StarRating";
 import { formatDate } from "@/lib/utils/date";
 import { SectionHeader } from "@/components/landing/SectionHeader";
 import { HOMEPAGE_TOKENS } from "@/lib/config/homepage";
+import { STORE_POLICIES } from "@/lib/config/store";
 
 /**
  * Testimonials Component (Server Component)
@@ -122,16 +123,15 @@ export async function Testimonials() {
                   <ShieldCheck className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-bold text-slate-900 mb-2">
-                  Heirloom Craftsmanship
+                  {STORE_POLICIES.defaultWarranty}
                 </h3>
                 <p className="text-slate-500 text-sm leading-relaxed">
-                  Every product in our catalog undergoes rigorous multi-stage
-                  quality control. Premium materials engineered for decade-long
-                  durability.
+                  Every product is covered against manufacturing and material
+                  defects under normal daily use.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-emerald-600 uppercase tracking-wider">
-                Lifetime Coverage
+                Warranty Included
               </div>
             </div>
 
@@ -141,15 +141,16 @@ export async function Testimonials() {
                   <HeartHandshake className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-bold text-slate-900 mb-2">
-                  30-Day In-Home Trial
+                  {STORE_POLICIES.returnWindowDays}-Day Return Window
                 </h3>
                 <p className="text-slate-500 text-sm leading-relaxed">
-                  Experience our pieces in your living space. If it doesn&apos;t
-                  meet your standards of harmony, return it with zero friction.
+                  Try items at home. Unused products in original packaging can
+                  be returned within {STORE_POLICIES.returnWindowDays} days for
+                  a full refund.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-emerald-600 uppercase tracking-wider">
-                100% Risk Free
+                {STORE_POLICIES.returnWindowDays}-Day Guarantee
               </div>
             </div>
 
@@ -159,15 +160,15 @@ export async function Testimonials() {
                   <MessageSquare className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-bold text-slate-900 mb-2">
-                  Design Studio Support
+                  Direct Order Support
                 </h3>
                 <p className="text-slate-500 text-sm leading-relaxed">
-                  Have questions regarding dimensions, materials, or custom
-                  setups? Our design team responds personally within 24 hours.
+                  Questions about sizing, materials, or an active order? Reach
+                  our support team {STORE_POLICIES.supportHours}.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-emerald-600 uppercase tracking-wider">
-                Human Concierge
+                Email Support
               </div>
             </div>
           </div>

@@ -1,6 +1,7 @@
 import { Package, Shield, Zap, Globe } from "lucide-react";
 
 import { constructMetadata } from "@/lib/utils/seo";
+import { STORE_POLICIES } from "@/lib/config/store";
 
 export const metadata = constructMetadata({
   title: "About Us",
@@ -12,7 +13,7 @@ export const metadata = constructMetadata({
 const stats = [
   { value: "50k+", label: "Happy Customers" },
   { value: "99%", label: "Satisfaction Rate" },
-  { value: "24/7", label: "Support" },
+  { value: `${STORE_POLICIES.returnWindowDays} Days`, label: "Return Window" },
   { value: "100+", label: "Curated Brands" },
 ];
 

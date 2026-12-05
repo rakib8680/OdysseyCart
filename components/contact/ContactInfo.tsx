@@ -1,30 +1,31 @@
-import { Mail, Clock, MapPin, ShieldCheck } from "lucide-react";
+import { Mail, Clock, Truck, ShieldCheck } from "lucide-react";
+import { STORE_POLICIES } from "@/lib/config/store";
 
 export function ContactInfo() {
   const infoCards = [
     {
       icon: Mail,
-      title: "Direct Email",
-      value: "support@odysseycart.com",
-      description: "We monitor inbox 7 days a week",
+      title: "Email Support",
+      value: STORE_POLICIES.supportEmail,
+      description: "Send order or product inquiries directly",
     },
     {
       icon: Clock,
       title: "Support Hours",
-      value: "Mon – Fri: 9am – 6pm EST",
-      description: "Weekend inquiries answered within 24h",
+      value: STORE_POLICIES.supportHours,
+      description: "Replies typically sent within 1 business day",
+    },
+    {
+      icon: Truck,
+      title: "Shipping Policy",
+      value: `Free Over ${STORE_POLICIES.freeShippingThresholdLabel}`,
+      description: `Flat ${STORE_POLICIES.standardShippingCostLabel} shipping on orders under ${STORE_POLICIES.freeShippingThresholdLabel}`,
     },
     {
       icon: ShieldCheck,
-      title: "Response Guarantee",
-      value: "< 24 Hour Turnaround",
-      description: "Priority queue for order & billing issues",
-    },
-    {
-      icon: MapPin,
-      title: "Headquarters",
-      value: "New York, NY",
-      description: "79 Madison Ave, 10th Floor",
+      title: "Returns & Warranty",
+      value: `${STORE_POLICIES.returnWindowDays}-Day Returns`,
+      description: `Includes ${STORE_POLICIES.defaultWarranty.toLowerCase()}`,
     },
   ];
 

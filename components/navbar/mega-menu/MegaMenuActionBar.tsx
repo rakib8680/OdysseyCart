@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { ArrowRight, Sparkles, LayoutGrid } from "lucide-react";
 import { MegaMenuActionPill } from "@/lib/config/navigation";
-import { formatPrice, SHIPPING_THRESHOLD } from "@/lib/utils/pricing";
+import { STORE_POLICIES } from "@/lib/config/store";
 import { cn } from "@/lib/utils";
 
 interface MegaMenuActionBarProps {
@@ -65,14 +65,14 @@ export function MegaMenuActionBar({
         })}
       </div>
 
-      {/* Trust & Guarantee Indicators (Sourced from SSOT Pricing Constants) */}
+      {/* Trust & Guarantee Indicators (Sourced from STORE_POLICIES SSOT) */}
       <div className="hidden sm:flex items-center gap-2 text-[11px] text-slate-400">
         <span>
           Free standard shipping on orders over{" "}
-          {formatPrice(SHIPPING_THRESHOLD, { showCents: false })}
+          {STORE_POLICIES.freeShippingThresholdLabel}
         </span>
         <span className="w-1 h-1 rounded-full bg-slate-300" aria-hidden="true" />
-        <span>30-day effortless returns</span>
+        <span>{STORE_POLICIES.returnWindowDays}-day returns</span>
       </div>
     </div>
   );

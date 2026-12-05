@@ -9,6 +9,7 @@ import { PRODUCT_CATEGORIES } from "@/lib/config/products";
 import { formatPrice, calculateDiscountedPrice } from "@/lib/utils/pricing";
 import { getProductImageUrl } from "@/lib/utils/productImages";
 import { HOMEPAGE_TOKENS } from "@/lib/config/homepage";
+import { STORE_POLICIES } from "@/lib/config/store";
 
 /**
  * HeroSection Component (Server Component)
@@ -82,7 +83,7 @@ export async function HeroSection() {
             <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 bg-linear-to-r from-emerald-50 via-teal-50/60 to-emerald-50/40 text-emerald-900 rounded-full text-[10.5px] sm:text-xs font-semibold uppercase tracking-normal sm:tracking-wider border border-emerald-200/70 shadow-2xs whitespace-nowrap max-w-full">
               <Sparkles className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-emerald-600 shrink-0" />
               <span>
-                Spring 2026 <span className="hidden sm:inline">Collection </span>• Free Shipping Over $100
+                New Arrivals <span className="hidden sm:inline">In Stock </span>• Free Shipping Over {STORE_POLICIES.freeShippingThresholdLabel}
               </span>
             </div>
 

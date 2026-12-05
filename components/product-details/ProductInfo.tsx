@@ -81,7 +81,7 @@ export default function ProductInfo({ product, selectedVariant }: ProductInfoPro
         </span>
       </a>
 
-      {/* Price & Installment Financing */}
+      {/* Price */}
       <div className="mb-6">
         <div className="flex items-baseline gap-3">
           <span className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
@@ -98,16 +98,6 @@ export default function ProductInfo({ product, selectedVariant }: ProductInfoPro
             </span>
           )}
         </div>
-        <p className="text-xs text-slate-500 flex items-center gap-1.5 mt-2">
-          <span>💳</span>
-          <span>
-            Or 4 interest-free payments of{" "}
-            <strong className="text-slate-700 font-semibold">
-              {formatPrice(discountedPrice / 4)}
-            </strong>{" "}
-            with Stripe
-          </span>
-        </p>
       </div>
 
       {/* Short Summary Hook */}
