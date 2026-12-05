@@ -1,4 +1,7 @@
-import { ACCEPTED_PAYMENT_METHODS } from "@/lib/config/store";
+import {
+  ACCEPTED_PAYMENT_METHODS,
+  type PaymentMethodBadge,
+} from "@/lib/config/store";
 import { cn } from "@/lib/utils";
 
 interface AcceptedPaymentsProps {
@@ -6,8 +9,96 @@ interface AcceptedPaymentsProps {
   className?: string;
 }
 
+function renderPaymentMark(
+  id: PaymentMethodBadge["id"],
+  isDark: boolean,
+) {
+  switch (id) {
+    case "visa":
+      return (
+        <span
+          className={cn(
+            "text-[10px] font-bold tracking-wider italic",
+            isDark ? "text-white" : "text-blue-700",
+          )}
+        >
+          VISA
+        </span>
+      );
+    case "mastercard":
+      return (
+        <span className="inline-flex items-center gap-1.5">
+          <span className="flex -space-x-1" aria-hidden="true">
+            <span className="w-2.5 h-2.5 rounded-full bg-[#EB001B]" />
+            <span className="w-2.5 h-2.5 rounded-full bg-[#F79E1B] opacity-90" />
+          </span>
+          <span
+            className={cn(
+              "text-[10px] font-medium",
+              isDark ? "text-slate-300" : "text-slate-700",
+            )}
+          >
+            Mastercard
+          </span>
+        </span>
+      );
+    case "amex":
+      return (
+        <span
+          className={cn(
+            "text-[10px] font-bold tracking-wider",
+            isDark ? "text-sky-400" : "text-blue-600",
+          )}
+        >
+          AMEX
+        </span>
+      );
+    case "apple-pay":
+      return (
+        <span
+          className={cn(
+            "text-[10px] font-medium",
+            isDark ? "text-slate-200" : "text-slate-800",
+          )}
+        >
+          Apple Pay
+        </span>
+      );
+    case "google-pay":
+      return (
+        <span
+          className={cn(
+            "text-[10px] font-medium",
+            isDark ? "text-slate-200" : "text-slate-800",
+          )}
+        >
+          <span
+            className={cn(
+              "font-bold",
+              isDark ? "text-sky-400" : "text-blue-600",
+            )}
+          >
+            G
+          </span>{" "}
+          Pay
+        </span>
+      );
+    case "stripe":
+      return (
+        <span
+          className={cn(
+            "text-[10px] font-bold tracking-tight lowercase",
+            isDark ? "text-indigo-300" : "text-indigo-600",
+          )}
+        >
+          stripe
+        </span>
+      );
+  }
+}
+
 /**
- * Displays supported Stripe payment networks in a restrained monochrome layout.
+ * Displays payment method badges supported via Stripe PaymentElement.
  * Reused across Checkout OrderSummary (light) and Footer (dark).
  */
 export function AcceptedPayments({
@@ -29,18 +120,18 @@ export function AcceptedPayments({
           Accepted payment methods
         </p>
       )}
-      <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+      <div className="flex flex-wrap items-center justify-center sm:justify-start gap-1.5 sm:gap-2">
         {ACCEPTED_PAYMENT_METHODS.map((method) => (
           <span
             key={method.id}
             className={cn(
-              "inline-flex items-center justify-center h-6 px-2.5 rounded border text-[11px] font-medium tracking-tight select-none",
+              "h-6 px-2.5 rounded border inline-flex items-center justify-center select-none",
               isDark
-                ? "bg-white/5 border-white/10 text-slate-300"
-                : "bg-slate-50 border-slate-200 text-slate-700",
+                ? "bg-white/6 border-white/10"
+                : "bg-white border-slate-200",
             )}
           >
-            {method.label}
+            {renderPaymentMark(method.id, isDark)}
           </span>
         ))}
       </div>

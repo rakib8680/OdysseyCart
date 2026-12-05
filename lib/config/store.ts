@@ -81,18 +81,19 @@ export const TRUST_PILLARS: TrustPillar[] = [
 ];
 
 export interface PaymentMethodBadge {
-  readonly id: string;
+  readonly id: "visa" | "mastercard" | "amex" | "apple-pay" | "google-pay" | "stripe";
   readonly label: string;
 }
 
 /**
- * Single Source of Truth (SSOT) for payment networks accepted through Stripe Checkout.
+ * Single Source of Truth (SSOT) for payment methods supported via Stripe PaymentElement.
  * Shared across checkout OrderSummary and storefront Footer.
  */
 export const ACCEPTED_PAYMENT_METHODS: readonly PaymentMethodBadge[] = [
-  { id: "visa", label: "Visa" },
+  { id: "visa", label: "VISA" },
   { id: "mastercard", label: "Mastercard" },
-  { id: "amex", label: "Amex" },
-  { id: "discover", label: "Discover" },
+  { id: "amex", label: "AMEX" },
+  { id: "apple-pay", label: "Apple Pay" },
+  { id: "google-pay", label: "G Pay" },
   { id: "stripe", label: "Stripe" },
 ];

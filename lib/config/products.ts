@@ -102,7 +102,7 @@ export interface CategoryDirectoryItem extends CategoryShowcaseItem {
 }
 
 /**
- * Curated high-resolution lifestyle fallback photography per department.
+ * Fallback lifestyle photography per department.
  * Centralized SSOT for CategoryShowcase, CategoryDirectory, and image fallback pipeline.
  */
 export const CATEGORY_FALLBACK_IMAGES: Record<string, string> = {
@@ -116,14 +116,14 @@ export const CATEGORY_FALLBACK_IMAGES: Record<string, string> = {
 
 /**
  * Single Source of Truth (SSOT) for Product Categories across OdysseyCart.
- * Consumed by admin creation forms, landing page curated collections, all-categories directory, and footer navigation.
+ * Consumed by admin creation forms, landing page category cards, all-categories directory, and footer navigation.
  */
 export const PRODUCT_CATEGORIES: ProductCategory[] = [
   {
     id: "furniture",
     name: "Furniture",
-    label: "Modern Furniture",
-    description: "Minimalist desks, ergonomic seating, and architectural workspace stands.",
+    label: "Furniture",
+    description: "Solid-wood desks, ergonomic chairs, and monitor stands.",
     href: "/items?category=Furniture",
     bgColor: "bg-amber-50/50",
     iconColor: "text-amber-500",
@@ -131,8 +131,8 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
   {
     id: "audio",
     name: "Audio",
-    label: "Precision Audio",
-    description: "Studio-grade ANC headphones, spatial wireless earbuds, and acoustic desk speakers.",
+    label: "Audio",
+    description: "Noise-cancelling headphones, wireless earbuds, and desktop speakers.",
     href: "/items?category=Audio",
     bgColor: "bg-indigo-50/50",
     iconColor: "text-indigo-500",
@@ -141,7 +141,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     id: "tech",
     name: "Tech",
     label: "Workspace Tech",
-    description: "Custom mechanical keyboards, high-speed docking hubs, and smart tech gear.",
+    description: "Mechanical keyboards, USB-C docking hubs, and wireless chargers.",
     href: "/items?category=Tech",
     bgColor: "bg-blue-50/50",
     iconColor: "text-blue-500",
@@ -150,7 +150,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     id: "living",
     name: "Living",
     label: "Lighting & Living",
-    description: "Ambient temperature-adjustable lamps, ceramic drinkware, and desktop organizers.",
+    description: "Adjustable desk lamps, ceramic drinkware, and desk organizers.",
     href: "/items?category=Living",
     bgColor: "bg-orange-50/50",
     iconColor: "text-orange-500",
@@ -159,7 +159,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     id: "carry",
     name: "Carry",
     label: "Bags & Travel",
-    description: "Weatherproof commuter packs, alpine trail backpacks, and RFID travel organizers.",
+    description: "Weather-resistant commuter packs, sleeves, and travel organizers.",
     href: "/items?category=Carry",
     bgColor: "bg-teal-50/50",
     iconColor: "text-teal-500",
@@ -167,8 +167,8 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
   {
     id: "footwear",
     name: "Footwear",
-    label: "Contemporary Footwear",
-    description: "Handcrafted full-grain leather sneakers and engineered daily footwear.",
+    label: "Footwear",
+    description: "Full-grain leather sneakers and everyday walking shoes.",
     href: "/items?category=Footwear",
     bgColor: "bg-rose-50/50",
     iconColor: "text-rose-500",

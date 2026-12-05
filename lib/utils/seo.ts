@@ -9,9 +9,9 @@ export interface SEOOptions {
   noIndex?: boolean;
 }
 
-const DEFAULT_TITLE = "OdysseyCart — Premium E-Commerce Storefront";
+const DEFAULT_TITLE = "OdysseyCart | Workspace, Audio & Everyday Goods";
 const DEFAULT_DESCRIPTION =
-  "Discover top-rated products, accessories, tech, and furniture with fast shipping and secure checkout on OdysseyCart.";
+  "Shop desks, audio gear, workspace tech, bags, and everyday goods with transparent shipping and Stripe checkout on OdysseyCart.";
 const DEFAULT_IMAGE = DEFAULT_OG_IMAGE;
 
 /**

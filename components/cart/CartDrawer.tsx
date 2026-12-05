@@ -76,7 +76,7 @@ export function CartDrawer() {
                 </p>
               </div>
               <Link
-                href="/items"
+                href="/items?sort=newest"
                 onClick={closeCart}
                 className="mt-4 px-6 py-3 sm:px-8 sm:py-3.5 bg-slate-900 text-white rounded-full text-sm sm:text-base font-bold hover:bg-emerald-600 transition-colors shadow-lg hover:shadow-emerald-600/20 flex items-center gap-2 group/btn"
               >

@@ -42,10 +42,10 @@ export function MegaMenuPanel({
         <div className="md:col-span-5">
           <div className="flex items-center justify-between pb-2.5 border-b border-slate-100/90 mb-3">
             <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
-              Featured Merchandising
+              Featured
             </span>
             <span className="text-[11px] font-medium text-slate-400">
-              Staff Curated
+              Popular Picks
             </span>
           </div>
 

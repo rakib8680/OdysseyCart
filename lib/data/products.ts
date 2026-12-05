@@ -392,8 +392,8 @@ export async function getCategoryDirectoryData(): Promise<CategoryDirectoryItem[
         categoryMap.set(lower, {
           id: slugify(rawCat),
           name: rawCat,
-          label: `${rawCat} Collection`,
-          description: `Explore our curated selection of ${rawCat} products.`,
+          label: rawCat,
+          description: `Browse ${rawCat.toLowerCase()} products.`,
           href: `/items?category=${encodeURIComponent(rawCat)}`,
           bgColor: "bg-slate-50/50",
           iconColor: "text-slate-600",

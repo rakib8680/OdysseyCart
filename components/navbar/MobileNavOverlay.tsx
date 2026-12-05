@@ -31,7 +31,7 @@ import { NavBrand } from "@/components/navbar/NavBrand";
 import {
   NAV_LINKS,
   PRODUCT_CATEGORIES,
-  CURATED_COLLECTIONS,
+  FEATURED_COLLECTIONS,
   NAV_BADGE_STYLES,
 } from "@/lib/config/navigation";
 import { cn } from "@/lib/utils";
@@ -308,10 +308,10 @@ export function MobileNavOverlay({
                     </div>
                   </div>
 
-                  {/* Expandable Curated Collections */}
+                  {/* Expandable Featured Collections */}
                   {itemsExpanded && (
                     <div className="flex flex-col gap-1.5 pt-1 pb-3 animate-in fade-in duration-200">
-                      {CURATED_COLLECTIONS.map((col) => (
+                      {FEATURED_COLLECTIONS.map((col) => (
                         <Link
                           key={col.id}
                           href={col.href}

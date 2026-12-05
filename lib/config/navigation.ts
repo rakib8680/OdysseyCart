@@ -86,7 +86,7 @@ export interface MegaMenuConfig {
   actions: MegaMenuActionPill[];
 }
 
-export interface CuratedCollection extends MegaMenuLinkItem {
+export interface FeaturedCollection extends MegaMenuLinkItem {
   description: string;
 }
 
@@ -113,14 +113,14 @@ export const NAV_LINKS: NavLink[] = [
 ];
 
 /**
- * Curated shopping collections.
+ * Featured shopping collections.
  * Consumed by MobileNavOverlay drawer and directly reused in ITEMS_MEGA_MENU_CONFIG.
  */
-export const CURATED_COLLECTIONS: CuratedCollection[] = [
+export const FEATURED_COLLECTIONS: FeaturedCollection[] = [
   {
     id: "new-arrivals",
     name: "New Arrivals",
-    description: "Fresh seasonal drops & latest architectural releases",
+    description: "Latest additions across all departments",
     href: "/items?sort=newest",
     badge: "New",
     badgeVariant: "emerald",
@@ -128,31 +128,29 @@ export const CURATED_COLLECTIONS: CuratedCollection[] = [
   {
     id: "best-sellers",
     name: "Best Sellers",
-    description: "Most coveted pieces chosen by our community",
+    description: "Top-selling items by order volume",
     href: "/items?sort=popular",
-    badge: "Hot",
+    badge: "Popular",
     badgeVariant: "amber",
   },
   {
     id: "top-rated",
     name: "Top Rated",
-    description: "Highest-rated customer favorites backed by verified reviews",
+    description: "Highest customer ratings from verified reviews",
     href: "/items?sort=top-rated",
-    badge: "★ 4.9",
+    badge: "Top",
     badgeVariant: "emerald",
   },
   {
-    id: "staff-picks",
-    name: "Staff Picks",
-    description: "Editor-tested gear for daily ergonomics & aesthetics",
+    id: "featured-picks",
+    name: "Featured",
+    description: "Highlighted items across furniture, audio, and tech",
     href: "/items",
-    badge: "Curated",
-    badgeVariant: "slate",
   },
   {
     id: "in-stock",
     name: "In Stock Only",
-    description: "Ready to ship immediately within 24 hours",
+    description: "Ready to ship within 1–2 business days",
     href: "/items",
   },
 ];
@@ -164,27 +162,25 @@ export const CURATED_COLLECTIONS: CuratedCollection[] = [
 export const QUICK_SHOP_FILTERS: MegaMenuLinkItem[] = [
   {
     id: "filter-sale",
-    name: "On Sale & Special Offers",
+    name: "On Sale",
     href: "/items",
     badge: "Sale",
     badgeVariant: "rose",
   },
   {
     id: "filter-under-50",
-    name: "Under $50 — Everyday Essentials",
+    name: "Under $50",
     href: "/items?maxPrice=50",
   },
   {
     id: "filter-under-100",
-    name: "Under $100 — Accessible Design",
+    name: "Under $100",
     href: "/items?maxPrice=100",
   },
   {
     id: "filter-luxury-tier",
-    name: "Luxury Tier ($200+) — Flagship Gear",
+    name: "$200 and Above",
     href: "/items?minPrice=200",
-    badge: "Studio",
-    badgeVariant: "slate",
   },
 ];
 
@@ -203,20 +199,20 @@ const toDepartmentLink = (catId: string): MegaMenuLinkItem => {
 };
 
 /**
- * Editorial Mega Menu Configuration for "Categories".
- * High-speed 3-column link stack + 2-card visual merchandising showcase.
- * Departments and photography are strictly derived from SSOT.
+ * Mega Menu Configuration for "Categories".
+ * 3-column link stack + 2-card product showcase.
+ * Departments and photography are derived from SSOT.
  */
 export const CATEGORIES_MEGA_MENU_CONFIG: MegaMenuConfig = {
   columns: [
     {
-      kicker: "Curated Intent",
+      kicker: "Browse By",
       items: [
         { id: "cat-all", name: "Shop All Products", href: "/items" },
-        { id: "cat-bestsellers", name: "Best Sellers", href: "/items?sort=popular", badge: "Hot", badgeVariant: "amber" },
-        { id: "cat-toprated", name: "Top Rated", href: "/items?sort=top-rated", badge: "★ 4.9", badgeVariant: "emerald" },
+        { id: "cat-bestsellers", name: "Best Sellers", href: "/items?sort=popular", badge: "Popular", badgeVariant: "amber" },
+        { id: "cat-toprated", name: "Top Rated", href: "/items?sort=top-rated", badge: "Top", badgeVariant: "emerald" },
         { id: "cat-new", name: "New Arrivals", href: "/items?sort=newest", badge: "New", badgeVariant: "slate" },
-        { id: "cat-deals", name: "Special Offers & Deals", href: "/items", badge: "Sale", badgeVariant: "rose" },
+        { id: "cat-deals", name: "On Sale", href: "/items", badge: "Sale", badgeVariant: "rose" },
       ],
     },
     {
@@ -224,10 +220,10 @@ export const CATEGORIES_MEGA_MENU_CONFIG: MegaMenuConfig = {
       items: ["furniture", "tech", "living"].map(toDepartmentLink),
     },
     {
-      kicker: "Lifestyle & Wear",
+      kicker: "Audio, Carry & Footwear",
       items: ["audio", "carry", "footwear"].map(toDepartmentLink),
       footerLink: {
-        label: "View All 6 Departments Directory →",
+        label: "All 6 Departments →",
         href: "/categories",
       },
     },
@@ -235,8 +231,8 @@ export const CATEGORIES_MEGA_MENU_CONFIG: MegaMenuConfig = {
   merchandise: [
     {
       id: "merch-aero-desk",
-      title: "Aero Minimalist Desk",
-      subtitle: "Solid walnut workspace engineered for daily focus",
+      title: "Aero Walnut Desk",
+      subtitle: "Solid walnut desktop with steel cable-routing frame",
       category: "Furniture",
       price: 649,
       compareAtPrice: 749,
@@ -247,8 +243,8 @@ export const CATEGORIES_MEGA_MENU_CONFIG: MegaMenuConfig = {
     },
     {
       id: "merch-apex-headphones",
-      title: "Apex Pro Studio ANC",
-      subtitle: "Acoustic precision with memory-foam ear cushions",
+      title: "Apex Studio ANC Headphones",
+      subtitle: "Active noise cancellation with memory-foam ear pads",
       category: "Audio",
       price: 299,
       image: CATEGORY_FALLBACK_IMAGES.audio,
@@ -265,7 +261,7 @@ export const CATEGORIES_MEGA_MENU_CONFIG: MegaMenuConfig = {
       icon: "arrow",
     },
     {
-      label: "Explore Department Directory",
+      label: "All Departments",
       href: "/categories",
       variant: "secondary",
       icon: "grid",
@@ -274,25 +270,24 @@ export const CATEGORIES_MEGA_MENU_CONFIG: MegaMenuConfig = {
 };
 
 /**
- * Editorial Mega Menu Configuration for "Items".
- * High-speed 3-column link stack + 2-card visual merchandising showcase.
- * Reuses CURATED_COLLECTIONS, QUICK_SHOP_FILTERS, and PRODUCT_CATEGORIES with zero duplication.
+ * Mega Menu Configuration for "Items".
+ * Reuses FEATURED_COLLECTIONS, QUICK_SHOP_FILTERS, and PRODUCT_CATEGORIES.
  */
 export const ITEMS_MEGA_MENU_CONFIG: MegaMenuConfig = {
   columns: [
     {
-      kicker: "Curated Collections",
-      items: CURATED_COLLECTIONS,
+      kicker: "Collections",
+      items: FEATURED_COLLECTIONS,
     },
     {
-      kicker: "Price & Value Tiers",
+      kicker: "Price Tiers",
       items: QUICK_SHOP_FILTERS,
     },
     {
-      kicker: "Browse By Department",
+      kicker: "Departments",
       items: ["furniture", "audio", "carry"].map(toDepartmentLink),
       footerLink: {
-        label: "Browse Complete Catalog Index →",
+        label: "Browse All Products →",
         href: "/items",
       },
     },
@@ -301,19 +296,19 @@ export const ITEMS_MEGA_MENU_CONFIG: MegaMenuConfig = {
     {
       id: "merch-walnut-tray",
       title: "Solid Walnut Charging Tray",
-      subtitle: "Dual Qi fast-wireless dock carved from American walnut",
+      subtitle: "Dual Qi wireless charger milled from solid walnut",
       category: "Tech",
       price: 89,
       compareAtPrice: 110,
       image: CATEGORY_FALLBACK_IMAGES.tech,
-      badge: "STAFF PICK",
+      badge: "FEATURED",
       badgeVariant: "dark",
       href: "/items?category=Tech",
     },
     {
       id: "merch-alloy-lamp",
       title: "Matte Alloy Desk Lamp",
-      subtitle: "3000K warm diffused architectural illumination",
+      subtitle: "Dimmable 3000K warm LED aluminum task lamp",
       category: "Living",
       price: 149,
       image: CATEGORY_FALLBACK_IMAGES.living,
@@ -324,7 +319,7 @@ export const ITEMS_MEGA_MENU_CONFIG: MegaMenuConfig = {
   ],
   actions: [
     {
-      label: "Browse Complete Catalog",
+      label: "Browse All Products",
       href: "/items",
       variant: "primary",
       icon: "arrow",
