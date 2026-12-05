@@ -82,8 +82,7 @@ export function NewsletterCTA() {
                 </button>
               </form>
               <p className="text-xs text-slate-500 mt-4 text-center md:text-left">
-                By subscribing, you agree to our Terms of Service. No spam,
-                ever.
+                By subscribing, you agree to our Terms of Service.
               </p>
             </div>
           </div>

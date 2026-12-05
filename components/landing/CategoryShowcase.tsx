@@ -21,7 +21,7 @@ export async function CategoryShowcase() {
         {/* Standardized Section Header */}
         <SectionHeader
           title="Shop by Category"
-          subtitle="Browse our carefully engineered selection across tech, ergonomic furniture, and everyday accessories."
+          subtitle="Furniture, audio, workspace tech, and everyday carry."
           action={{
             label: "View All",
             href: "/categories",

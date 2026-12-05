@@ -1,26 +1,23 @@
 import Link from "next/link";
-import {
-  ShieldCheck,
-  MessageSquare,
-  ArrowRight,
-  HeartHandshake,
-} from "lucide-react";
+import { ShieldCheck, ArrowRight } from "lucide-react";
 import { getTopReviews } from "@/app/actions/reviews";
 import { StarRating } from "@/components/reviews/StarRating";
 import { formatDate } from "@/lib/utils/date";
 import { SectionHeader } from "@/components/landing/SectionHeader";
 import { HOMEPAGE_TOKENS } from "@/lib/config/homepage";
-import { STORE_POLICIES } from "@/lib/config/store";
 
 /**
  * Testimonials Component (Server Component)
  *
- * Displays verified customer reviews from MongoDB to eliminate the conversion
- * social-proof gap. Gracefully renders a brand satisfaction promise if no
- * approved reviews exist in the database yet.
+ * Displays verified customer reviews from MongoDB.
+ * Returns null when no approved reviews exist yet to keep the landing page clean.
  */
 export async function Testimonials() {
   const reviews = await getTopReviews(6);
+
+  if (!reviews || reviews.length === 0) {
+    return null;
+  }
 
   return (
     <section
@@ -29,14 +26,13 @@ export async function Testimonials() {
       <div className={HOMEPAGE_TOKENS.container}>
         {/* Standardized Section Header */}
         <SectionHeader
-          title="What Our Customers Say"
-          subtitle="Real reviews from verified buyers across the globe."
+          title="What Customers Say"
+          subtitle="Reviews from verified orders."
           align="center"
         />
 
         {/* Dynamic Reviews Grid */}
-        {reviews && reviews.length > 0 ? (
-          <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-6 lg:gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-6 lg:gap-8">
             {reviews.map((review) => {
               const initial =
                 review.userName?.trim().charAt(0).toUpperCase() || "C";
@@ -113,66 +109,7 @@ export async function Testimonials() {
                 </div>
               );
             })}
-          </div>
-        ) : (
-          /* Brand Trust & Satisfaction Promise (Graceful empty-reviews fallback) */
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
-            <div className="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-2xs flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-600 mb-6">
-                  <ShieldCheck className="w-6 h-6" />
-                </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-2">
-                  {STORE_POLICIES.defaultWarranty}
-                </h3>
-                <p className="text-slate-500 text-sm leading-relaxed">
-                  Every product is covered against manufacturing and material
-                  defects under normal daily use.
-                </p>
-              </div>
-              <div className="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-emerald-600 uppercase tracking-wider">
-                Warranty Included
-              </div>
-            </div>
-
-            <div className="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-2xs flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-600 mb-6">
-                  <HeartHandshake className="w-6 h-6" />
-                </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-2">
-                  {STORE_POLICIES.returnWindowDays}-Day Return Window
-                </h3>
-                <p className="text-slate-500 text-sm leading-relaxed">
-                  Try items at home. Unused products in original packaging can
-                  be returned within {STORE_POLICIES.returnWindowDays} days for
-                  a full refund.
-                </p>
-              </div>
-              <div className="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-emerald-600 uppercase tracking-wider">
-                {STORE_POLICIES.returnWindowDays}-Day Guarantee
-              </div>
-            </div>
-
-            <div className="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-xs flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-600 mb-6">
-                  <MessageSquare className="w-6 h-6" />
-                </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-2">
-                  Direct Order Support
-                </h3>
-                <p className="text-slate-500 text-sm leading-relaxed">
-                  Questions about sizing, materials, or an active order? Reach
-                  our support team {STORE_POLICIES.supportHours}.
-                </p>
-              </div>
-              <div className="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-emerald-600 uppercase tracking-wider">
-                Email Support
-              </div>
-            </div>
-          </div>
-        )}
+        </div>
       </div>
     </section>
   );

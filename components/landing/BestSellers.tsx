@@ -21,7 +21,7 @@ export async function BestSellers() {
         <ProductCarousel
           products={products}
           title="Best Sellers"
-          subtitle="Our most popular and highest-rated essentials, backed by verified customer reviews."
+          subtitle="Most ordered products across all departments."
           action={{
             label: "View All",
             href: "/items?sort=popular",

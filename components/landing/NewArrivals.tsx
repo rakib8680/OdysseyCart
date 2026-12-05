@@ -21,7 +21,7 @@ export async function NewArrivals() {
         <ProductCarousel
           products={products}
           title="New Arrivals"
-          subtitle="Recently added products and fresh seasonal drops."
+          subtitle="Latest additions to the catalog."
           action={{
             label: "View All",
             href: "/items?sort=newest",

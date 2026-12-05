@@ -23,7 +23,7 @@ export async function OnSale() {
       <div className={HOMEPAGE_TOKENS.container}>
         <SectionHeader
           title="On Sale"
-          subtitle="Save on top-rated architectural tech, furniture, and everyday essentials."
+          subtitle="Current markdowns across furniture, audio, and tech."
           action={{
             label: "View All Deals",
             href: "/items?sort=discount",

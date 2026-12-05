@@ -28,9 +28,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-sm text-slate-500 leading-relaxed mb-8 max-w-xs">
-              Curating the world&apos;s finest artifacts for the modern
-              lifestyle. Built for uncompromising performance and designed for
-              timeless aesthetics.
+              Furniture, audio gear, workspace tech, bags, and everyday goods.
             </p>
             {/* Social Icons */}
             <div className="flex items-center gap-4">

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Star, Users, CheckCircle2, Sparkles } from "lucide-react";
+import { ArrowRight, Sparkles } from "lucide-react";
 import {
   getProductListings,
   getFeaturedProducts,
@@ -87,19 +87,18 @@ export async function HeroSection() {
               </span>
             </div>
 
-            {/* Inclusive Multi-Category Headline */}
+            {/* Headline */}
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.1] sm:leading-[1.08]">
-              Thoughtfully <br className="hidden sm:inline" /> Curated for{" "}
-              <br className="hidden sm:inline" />
+              Objects for Work, <br className="hidden sm:inline" />
               <span className="bg-linear-to-r from-emerald-800 via-emerald-600 to-teal-800 bg-clip-text text-transparent">
-                Home, Work & Life.
+                Home &amp; Daily Carry.
               </span>
             </h1>
 
-            {/* Lifestyle Subtitle */}
+            {/* Subtitle */}
             <p className="text-slate-600 text-sm sm:text-base lg:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0">
-              Discover timeless furniture, ambient lighting, precision audio,
-              and daily essentials designed to elevate your everyday spaces.
+              Desks, audio gear, lighting, workspace tech, and bags built for
+              everyday use.
             </p>
 
             {/* Commercial Action CTAs */}
@@ -108,7 +107,7 @@ export async function HeroSection() {
                 href="/items"
                 className="w-full sm:w-auto px-7 py-3.5 bg-slate-900 text-white rounded-xl text-sm font-bold hover:bg-emerald-700 transition-all duration-200 flex items-center justify-center gap-2 group shadow-md shadow-slate-900/10 active:scale-95"
               >
-                <span>Shop All Departments</span>
+                <span>Shop All Products</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </Link>
 
@@ -116,7 +115,7 @@ export async function HeroSection() {
                 href="/items?sort=discount"
                 className="w-full sm:w-auto px-7 py-3.5 bg-white text-slate-900 border border-slate-200 hover:border-slate-400 rounded-xl text-sm font-bold transition-all duration-200 flex items-center justify-center active:scale-95 shadow-2xs"
               >
-                <span>Explore Deals</span>
+                <span>View Sale</span>
               </Link>
             </div>
 
@@ -136,24 +135,6 @@ export async function HeroSection() {
                     <ArrowRight className="w-3 h-3 text-slate-400 group-hover:text-emerald-600 transition-colors" />
                   </Link>
                 ))}
-              </div>
-            </div>
-
-            {/* Social Proof & Conversion Signals */}
-            <div className="pt-1 flex flex-wrap items-center justify-center lg:justify-start gap-5 sm:gap-6 text-xs text-slate-500 font-medium">
-              <div className="flex items-center gap-1.5">
-                <Star className="w-4 h-4 text-amber-500 fill-amber-400 shrink-0" />
-                <span className="font-semibold text-slate-800">
-                  4.9 / 5 Rating
-                </span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <Users className="w-4 h-4 text-emerald-600 shrink-0" />
-                <span>1,200+ Verified Buyers</span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                <span>Satisfaction Guaranteed</span>
               </div>
             </div>
           </div>
@@ -213,7 +194,7 @@ export async function HeroSection() {
                       </div>
 
                       <span className="inline-flex items-center gap-1 text-xs font-bold text-slate-900 group-hover:text-emerald-600 transition-colors">
-                        <span>Explore</span>
+                        <span>View</span>
                         <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                       </span>
                     </div>
@@ -269,7 +250,7 @@ export async function HeroSection() {
                         </div>
 
                         <span className="inline-flex items-center gap-1 text-xs font-bold text-slate-900 group-hover:text-emerald-600 transition-colors">
-                          <span>Explore</span>
+                          <span>View</span>
                           <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                         </span>
                       </div>
