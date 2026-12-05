@@ -90,7 +90,7 @@ export default function PricingSection({
             {...register("isFeatured")}
           />
           <label htmlFor="isFeatured" className="text-sm text-slate-700">
-            <span className="font-medium">Featured Product</span> — Display this
+            <span className="font-medium">Featured Product:</span> Display this
             product on the landing page
           </label>
         </div>

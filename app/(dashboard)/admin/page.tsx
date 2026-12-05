@@ -14,6 +14,7 @@ import { AnalyticsDashboard } from "@/components/analytics/AnalyticsDashboard";
 const ADMIN_DESCRIPTIONS: Record<string, string> = {
   "/admin/orders": "View and manage all customer orders",
   "/admin/products": "Add, edit, and manage your product catalog",
+  "/admin/reviews": "Approve or remove customer product reviews",
 };
 
 export default function AdminPage() {

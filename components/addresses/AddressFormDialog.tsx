@@ -104,7 +104,7 @@ export function AddressFormDialog({
           <FormInput
             label="Full Name"
             id="addr-fullName"
-            placeholder="John Doe"
+            placeholder="Full name"
             error={errors.fullName?.message}
             {...register("fullName")}
           />

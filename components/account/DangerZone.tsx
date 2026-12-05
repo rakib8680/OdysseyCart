@@ -69,7 +69,7 @@ export function DangerZone() {
     <div className="rounded-2xl border border-red-200 bg-red-50/30 p-4 sm:p-6">
       <h2 className="text-sm font-semibold text-red-700 mb-2 flex items-center gap-2">
         <AlertTriangle className="w-4 h-4" />
-        Danger Zone
+        Delete Account
       </h2>
       <p className="text-xs sm:text-sm text-slate-600 mb-4">
         Permanently delete your account and anonymize all personal data. Your
@@ -92,7 +92,7 @@ export function DangerZone() {
 
         <AlertDialogContent>
           <AlertDialogHeader>
-            <AlertDialogTitle>Are you absolutely sure?</AlertDialogTitle>
+            <AlertDialogTitle>Delete your account?</AlertDialogTitle>
             <AlertDialogDescription>
               This action cannot be undone. Your personal data will be
               permanently anonymized and your account will be disabled.

@@ -91,7 +91,9 @@ export default function AccountWishlistPage() {
           <div className="flex items-center gap-2">
             <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-[11px] sm:text-xs font-medium text-slate-600 dark:text-slate-300">
               Saved Items:{" "}
-              <strong className="text-slate-900 dark:text-white font-semibold">{items.length}</strong>
+              <strong className="text-slate-900 dark:text-white font-semibold">
+                {items.length}
+              </strong>
             </span>
           </div>
         )}

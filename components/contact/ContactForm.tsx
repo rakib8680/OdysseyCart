@@ -118,7 +118,7 @@ export function ContactForm() {
           {...register("name")}
           id="contact-name"
           label="Full Name *"
-          placeholder="John Doe"
+          placeholder="Full name"
           error={errors.name?.message}
         />
 

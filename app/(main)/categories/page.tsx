@@ -6,9 +6,9 @@ import { CategoryDirectoryCard } from "@/components/categories/CategoryDirectory
 import { constructMetadata } from "@/lib/utils/seo";
 
 export const metadata: Metadata = constructMetadata({
-  title: "All Departments & Product Categories",
+  title: "All Departments & Categories",
   description:
-    "Explore our complete directory of curated shopping departments, from precision audio and connected tech to ergonomic furniture and daily accessories.",
+    "Browse all product departments on OdysseyCart: furniture, audio, workspace tech, lighting, bags, and footwear.",
   url: "/categories",
 });
 
@@ -48,20 +48,19 @@ export default async function CategoriesPage() {
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-emerald-50 text-emerald-800 rounded-full text-xs font-semibold uppercase tracking-wider border border-emerald-200/70 mb-3 shadow-2xs">
             <Layers className="w-3.5 h-3.5 text-emerald-600" />
             <span>
-              {categories.length} Curated Departments • {totalProducts} Total Products
+              {categories.length} Departments · {totalProducts} Products
             </span>
           </div>
 
           {/* Main Title */}
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-slate-900 tracking-tight leading-tight">
-            Shop All Departments
+            All Departments
           </h1>
 
           {/* Subtitle */}
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed mt-2.5">
-            Discover our full directory of product categories, from precision audio
-            and ergonomic seating to everyday carry essentials. Select a department
-            below to explore available collections.
+            Browse furniture, audio, workspace tech, lighting, carry, and
+            footwear.
           </p>
         </div>
 

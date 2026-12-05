@@ -24,7 +24,7 @@ export function DeleteConfirmModal({
   isOpen,
   onClose,
   onConfirm,
-  title = "Are you absolutely sure?",
+  title = "Confirm deletion",
   description,
   itemName,
   isDeleting,

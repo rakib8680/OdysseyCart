@@ -112,7 +112,7 @@ export default function BasicInfoSection({
           <input
             type="text"
             className={inputStyles}
-            placeholder="e.g., wireless, premium, 2024, bestseller"
+            placeholder="e.g., wireless, walnut, usb-c, desk"
             {...register("tags")}
           />
           <p className="text-slate-400 text-xs mt-1">

@@ -3,7 +3,7 @@ import { useState } from "react";
 import { toast } from "sonner";
 import { Loader2, ShieldCheck, MapPin, Package, Lock } from "lucide-react";
 import { CartItem } from "@/lib/types/cart";
-import { OrderTotals } from "@/lib/utils/pricing";
+import { OrderTotals, formatPrice } from "@/lib/utils/pricing";
 import { TShippingForm } from "@/lib/validations/checkout";
 import { cartItemKey } from "@/lib/utils/cart";
 import { SummaryItem } from "./SummaryItem";
@@ -126,7 +126,7 @@ export function ReviewStep({
         ) : (
           <>
             <Lock className="w-4 h-4" />
-            Place Order — ${totals.total.toFixed(2)}
+            Place Order ({formatPrice(totals.total)})
           </>
         )}
       </button>

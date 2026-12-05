@@ -15,7 +15,7 @@ export function ProtectedRoute({ children }: { children: React.ReactNode }) {
     if (!loading && !user) {
       // If no valid session, redirect to login page.
       // We pass the current path as a URL parameter so they can be redirected back after successful login if we want.
-      toast.error("Unauthorized Access. Please Login to continue.");
+      toast.error("Please sign in to continue.");
       router.push(`/login?redirect=${encodeURIComponent(pathname)}`);
     }
   }, [user, loading, router, pathname]);

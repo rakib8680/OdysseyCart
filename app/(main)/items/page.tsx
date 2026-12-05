@@ -17,16 +17,16 @@ export async function generateMetadata({
 }: PageProps): Promise<Metadata> {
   const params = productFilterCache.parse(await searchParams);
 
-  let title = "All Products - Collection";
+  let title = "All Products";
   let description =
     "Browse our full catalog of premium products, accessories, tech, and furniture on OdysseyCart.";
 
   if (params.category) {
-    title = `${params.category} Collection`;
-    description = `Explore our curated ${params.category} collection. Quality items with fast shipping and easy returns.`;
+    title = `${params.category} Products`;
+    description = `Browse ${params.category.toLowerCase()} products with transparent shipping and 30-day returns on OdysseyCart.`;
   } else if (params.search) {
     title = `Search: "${params.search}"`;
-    description = `Search results for "${params.search}" on OdysseyCart. Discover matching top-rated products.`;
+    description = `Search results for "${params.search}" on OdysseyCart.`;
   }
 
   return constructMetadata({

@@ -54,7 +54,7 @@ export function CollectionHero({
               href="/items"
               className="hover:text-slate-600 transition-colors"
             >
-              Collection
+              Products
             </Link>
             <ChevronRight className="w-3.5 h-3.5" />
             <span className="text-slate-600 font-medium">
@@ -62,14 +62,14 @@ export function CollectionHero({
             </span>
           </>
         ) : (
-          <span className="text-slate-600 font-medium">Collection</span>
+          <span className="text-slate-600 font-medium">Products</span>
         )}
       </nav>
 
       {/* Pill Badge */}
       <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-100 text-emerald-700 text-xs font-semibold uppercase tracking-wider">
         <Sparkles className="w-3.5 h-3.5" />
-        <span>Premium Collection</span>
+        <span>Catalog</span>
       </div>
 
       {/* Title */}

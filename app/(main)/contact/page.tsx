@@ -21,17 +21,16 @@ export default function ContactPage() {
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100/80 dark:bg-emerald-950/80 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 text-xs font-semibold uppercase tracking-wider">
             <Headset className="w-3.5 h-3.5" />
-            <span>Customer Care & Assistance</span>
+            <span>Support</span>
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-            We're Here to Help
+            Contact Support
           </h1>
 
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-            Have questions about an ongoing order, product availability, or
-            custom requests? Our dedicated team is committed to providing
-            prompt, attentive support.
+            Questions about an order, product sizing, or returns? Send a message
+            below and our team will follow up by email.
           </p>
         </div>
 
@@ -43,7 +42,7 @@ export default function ContactPage() {
               <div className="flex items-center gap-2 mb-4">
                 <MessageSquare className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
                 <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-                  Support Channels & Commitments
+                  Support Details
                 </h2>
               </div>
               <ContactInfo />

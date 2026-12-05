@@ -154,17 +154,11 @@ export default function VariantPicker({
               >
                 {option.name}
                 {selectedValue && (
-                  <span className="text-emerald-700 font-medium ml-1.5 font-sans">
-                    — {selectedValue}
+                  <span className="text-emerald-700 font-medium ml-1 font-sans">
+                    : {selectedValue}
                   </span>
                 )}
               </label>
-
-              {isSize && !compact && (
-                <span className="text-xs text-slate-400 font-medium select-none">
-                  Standard sizing
-                </span>
-              )}
             </div>
 
             {/* Specialized Modular Option Visualizers */}
@@ -204,7 +198,7 @@ export default function VariantPicker({
         selectedVariant?.price &&
         selectedVariant.price !== basePrice && (
           <p className="text-xs sm:text-sm text-slate-500 flex items-center gap-1.5 pt-1 font-medium">
-            <span>Price updated for selected variant:</span>
+            <span>Selected variant price:</span>
             <span className="font-bold text-slate-900">
               {formatPrice(displayPrice)}
             </span>

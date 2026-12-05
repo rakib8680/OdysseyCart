@@ -29,7 +29,7 @@ export function ShippingProgress({ subtotal }: ShippingProgressProps) {
           <>
             <PartyPopper className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-emerald-500 shrink-0" />
             <p className="text-xs sm:text-sm font-semibold text-emerald-700">
-              You've unlocked <span className="uppercase">free shipping!</span>
+              You qualify for free shipping
             </p>
           </>
         ) : (

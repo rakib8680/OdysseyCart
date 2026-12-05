@@ -68,7 +68,7 @@ export function ShippingForm({
       {/* Full Name */}
       <FormInput
         label="Full Name"
-        placeholder="John Doe"
+        placeholder="Full name"
         error={errors.fullName?.message}
         {...register("fullName")}
       />

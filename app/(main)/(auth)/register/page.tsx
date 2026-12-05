@@ -30,7 +30,7 @@ export default function RegisterPage() {
 
     try {
       await register(email, password, name);
-      toast.success("Account created successfully!");
+      toast.success("Account created");
     } catch (err: any) {
       const msg = err.message || "Failed to create account. Please try again.";
       setError(msg);
@@ -68,7 +68,7 @@ export default function RegisterPage() {
           name="name"
           type="text"
           required
-          placeholder="John Doe"
+          placeholder="Full name"
           value={name}
           onChange={(e) => setName(e.target.value)}
         />

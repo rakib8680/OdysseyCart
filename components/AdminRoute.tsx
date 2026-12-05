@@ -15,7 +15,7 @@ export function AdminRoute({ children }: { children: React.ReactNode }) {
     // Wait until both Firebase auth state and our MongoDB sync are finished
     if (!loading) {
       if (!user) {
-        toast.error("Unauthorized Access. Please Login to continue.");
+        toast.error("Please sign in to continue.");
         router.push(`/login?redirect=${encodeURIComponent(pathname)}`);
       } else if (dbUser && dbUser.role !== "admin") {
         toast.error("Access Denied: Admins Only");

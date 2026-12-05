@@ -68,7 +68,7 @@ export function CartDrawer() {
               </div>
               <div className="space-y-2">
                 <h3 className="text-lg sm:text-xl font-bold text-slate-900">
-                  Your cart is lonely
+                  Your cart is empty
                 </h3>
                 <p className="text-sm sm:text-base text-slate-500 max-w-62.5">
                   Looks like you haven't added anything yet. Let's find some
@@ -80,7 +80,7 @@ export function CartDrawer() {
                 onClick={closeCart}
                 className="mt-4 px-6 py-3 sm:px-8 sm:py-3.5 bg-slate-900 text-white rounded-full text-sm sm:text-base font-bold hover:bg-emerald-600 transition-colors shadow-lg hover:shadow-emerald-600/20 flex items-center gap-2 group/btn"
               >
-                Shop New Arrivals
+                Browse New Arrivals
                 <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -136,8 +136,8 @@ export function CartDrawer() {
             <div className="flex flex-col items-center gap-2 mt-1 sm:mt-2">
               <div className="flex items-center gap-1.5 text-slate-400">
                 <Lock className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
-                <span className="text-[10px] sm:text-xs font-medium uppercase tracking-wider">
-                  Secure Encrypted Checkout
+                <span className="text-[10px] sm:text-xs font-medium tracking-wide text-slate-500">
+                  Encrypted checkout via Stripe
                 </span>
               </div>
               <button

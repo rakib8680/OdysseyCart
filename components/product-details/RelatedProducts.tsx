@@ -25,14 +25,14 @@ export default function RelatedProducts({ items }: RelatedProductsProps) {
         <div>
           <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 text-[11px] font-semibold tracking-wide uppercase mb-2">
             <Sparkles className="w-3 h-3 text-amber-500" />
-            Curated Recommendations
+            Related
           </div>
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
-            You Might Also Like
+            Related Products
           </h2>
         </div>
         <p className="text-xs sm:text-sm text-slate-500">
-          Handpicked items related to this product
+          More items in this category
         </p>
       </div>
 

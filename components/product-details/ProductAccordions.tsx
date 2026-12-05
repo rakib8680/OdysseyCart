@@ -122,7 +122,7 @@ export function ProductAccordions({
     },
     {
       id: "story",
-      title: "Product Story & Highlights",
+      title: "Description",
       icon: FileText,
       content: (
         <div className="space-y-4 pt-1 pb-4">
@@ -134,7 +134,7 @@ export function ProductAccordions({
           {product.tags && product.tags.length > 0 && (
             <div className="pt-3 border-t border-slate-100">
               <p className="text-xs font-semibold text-slate-700 mb-2">
-                Related Topics & Tags
+                Tags
               </p>
               <div className="flex flex-wrap gap-1.5">
                 {product.tags.map((tag: string, idx: number) => (

@@ -24,7 +24,7 @@ interface BackButtonProps {
  */
 export function BackButton({
   fallbackHref = "/items",
-  label = "Back to Collection",
+  label = "Back to Products",
   className,
 }: BackButtonProps) {
   const router = useRouter();

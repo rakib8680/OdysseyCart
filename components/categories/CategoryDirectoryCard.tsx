@@ -69,7 +69,7 @@ export function CategoryDirectoryCard({ category }: CategoryDirectoryCardProps) 
 
         {/* Action Link Bar */}
         <div className="pt-2 flex items-center gap-2 text-xs sm:text-sm font-semibold text-emerald-400 group-hover:text-emerald-300 transition-colors">
-          <span>Explore Department</span>
+          <span>View Department</span>
           <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1.5" />
         </div>
       </div>

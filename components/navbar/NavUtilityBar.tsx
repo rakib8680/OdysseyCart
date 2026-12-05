@@ -95,7 +95,7 @@ export function NavUtilityBar({
               href="/register"
               className="px-3.5 py-1.5 bg-slate-900 text-white rounded-lg text-xs font-bold hover:bg-emerald-600 transition-colors shadow-2xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600/40"
             >
-              Get Started
+              Sign Up
             </Link>
           </div>
         )}

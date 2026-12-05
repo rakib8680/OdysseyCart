@@ -268,10 +268,10 @@ export function OrderDetailSheet({
                 <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col gap-3">
                   <div>
                     <h4 className="text-xs font-bold text-slate-700 uppercase tracking-wider">
-                      Fulfillment Action
+                      Order Status
                     </h4>
                     <p className="text-xs text-slate-500 mt-0.5">
-                      Move this order to the next step of the pipeline.
+                      Update fulfillment status for this order.
                     </p>
                   </div>
                   {order.status === "paid" && (

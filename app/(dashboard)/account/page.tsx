@@ -27,7 +27,7 @@ export default function AccountPage() {
         />
         <div>
           <h1 className="text-2xl font-bold text-slate-900">
-            Welcome back, {user?.displayName || "there"}!
+            {user?.displayName ? `Welcome back, ${user.displayName}` : "Account Overview"}
           </h1>
           <p className="text-sm text-slate-500">
             Manage your account, orders, and addresses
