@@ -3,8 +3,8 @@ import { CartItem } from "@/lib/types/cart";
 // ==========================================
 // SHARED PRICING CONSTANTS
 // ==========================================
-export const SHIPPING_THRESHOLD = 1000;
-export const SHIPPING_COST = 50;
+export const SHIPPING_THRESHOLD = 100;
+export const SHIPPING_COST = 15;
 export const TAX_RATE = 0.05; // 5%
 
 // ==========================================
