@@ -2,6 +2,7 @@ import { Section, Text, Button } from "react-email";
 import * as React from "react";
 import { BaseEmailLayout, styles, colors } from "./BaseEmailLayout";
 import { getBaseUrl } from "@/lib/utils";
+import { STORE_POLICIES } from "@/lib/config/store";
 import type { OrderStatus } from "@/lib/models/Order";
 
 // ==========================================
@@ -20,23 +21,20 @@ interface OrderStatusUpdateEmailProps {
 /** Maps order statuses to human-readable labels and colors */
 const STATUS_CONFIG: Record<
   string,
-  { label: string; color: string; bgColor: string; emoji: string; message: string }
+  { label: string; color: string; bgColor: string; message: string }
 > = {
   shipped: {
     label: "Shipped",
     color: "#1d4ed8",
     bgColor: "#dbeafe",
-    emoji: "📦",
     message:
-      "Great news! Your order has been shipped and is on its way to you. You can track your delivery status from your account.",
+      "Your order has been shipped and is on its way. You can check the latest delivery status anytime from your account.",
   },
   delivered: {
     label: "Delivered",
     color: colors.emerald700,
     bgColor: "#d1fae5",
-    emoji: "✅",
-    message:
-      "Your order has been delivered! We hope you love your new items. If you have any questions, don't hesitate to reach out.",
+    message: `Your order has been delivered. If you need assistance with an item or would like to initiate a return within ${STORE_POLICIES.returnWindowDays} days, reply to this email or visit our support page.`,
   },
 };
 
@@ -56,19 +54,15 @@ export function OrderStatusUpdateEmail({
     label: newStatus,
     color: colors.slate700,
     bgColor: colors.slate100,
-    emoji: "📋",
     message: "Your order status has been updated.",
   };
 
   return (
     <BaseEmailLayout
-      previewText={`Order ${formatOrderId(orderId)} — ${config.label}`}
+      previewText={`Order ${formatOrderId(orderId)} status: ${config.label}`}
     >
       {/* ── Status Badge ── */}
-      <Section style={{ textAlign: "center" as const, margin: "0 0 24px" }}>
-        <Text style={{ fontSize: "40px", margin: "0 0 8px" }}>
-          {config.emoji}
-        </Text>
+      <Section style={{ textAlign: "left" as const, margin: "0 0 20px" }}>
         <Text
           style={{
             ...styles.badge,
@@ -82,7 +76,7 @@ export function OrderStatusUpdateEmail({
 
       {/* ── Greeting & Message ── */}
       <Text style={styles.heading}>
-        Hi {customerName}, your order is {config.label.toLowerCase()}!
+        Hi {customerName}, your order is {config.label.toLowerCase()}.
       </Text>
       <Text style={styles.paragraph}>{config.message}</Text>
 

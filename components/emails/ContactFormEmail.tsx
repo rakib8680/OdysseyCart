@@ -57,7 +57,7 @@ export function ContactFormEmail({
       </Section>
 
       <Text style={styles.replyNotice}>
-        💡 <strong>Tip:</strong> Click "Reply" in your email client to send a response directly to <strong>{email}</strong>.
+        <strong>Note:</strong> Reply directly in your email client to send a response to <strong>{email}</strong>.
       </Text>
     </BaseEmailLayout>
   );

@@ -25,9 +25,9 @@ export function OrderConfirmationEmail({
   const orderDate = formatDate(order.createdAt, "long");
 
   return (
-    <BaseEmailLayout previewText={`Order ${formatOrderId(order._id)} confirmed — thank you for your purchase!`}>
+    <BaseEmailLayout previewText={`Order ${formatOrderId(order._id)} confirmed. Thank you for your purchase.`}>
       {/* ── Greeting ── */}
-      <Text style={styles.heading}>Order Confirmed! 🎉</Text>
+      <Text style={styles.heading}>Order Confirmed</Text>
       <Text style={styles.paragraph}>
         Hi {order.shippingInfo.fullName}, thank you for your order. We've
         received your payment and will begin preparing your items right away.

@@ -2,37 +2,46 @@ import { Section, Text, Button } from "react-email";
 import * as React from "react";
 import { BaseEmailLayout, styles, colors } from "./BaseEmailLayout";
 import { getBaseUrl } from "@/lib/utils";
+import { STORE_POLICIES } from "@/lib/config/store";
 
 // ==========================================
 // WELCOME EMAIL
 // ==========================================
 // Sent upon new user registration.
-// Provides a warm welcome with store highlights and CTA.
 
 interface WelcomeEmailProps {
   name: string;
 }
 
 const HIGHLIGHTS = [
-  { emoji: "🎯", title: "Curated Selection", description: "Premium products handpicked for quality" },
-  { emoji: "🚀", title: "Fast Shipping", description: "Quick and reliable delivery to your door" },
-  { emoji: "🛡️", title: "Secure Checkout", description: "Your payment info is always protected" },
+  {
+    title: `Free Shipping Over ${STORE_POLICIES.freeShippingThresholdLabel}`,
+    description: `Flat ${STORE_POLICIES.standardShippingCostLabel} standard rate on orders under ${STORE_POLICIES.freeShippingThresholdLabel}`,
+  },
+  {
+    title: `${STORE_POLICIES.returnWindowDays}-Day Returns`,
+    description: `Full refund on unused items returned within ${STORE_POLICIES.returnWindowDays} days`,
+  },
+  {
+    title: STORE_POLICIES.defaultWarranty,
+    description: "Coverage against manufacturing and material defects",
+  },
 ];
 
 const BASE_URL = getBaseUrl();
 
 export function WelcomeEmail({ name }: WelcomeEmailProps) {
   return (
-    <BaseEmailLayout previewText={`Welcome to OdysseyCart, ${name}!`}>
+    <BaseEmailLayout previewText={`Welcome to OdysseyCart, ${name}.`}>
       {/* ── Greeting ── */}
-      <Text style={styles.heading}>Welcome to OdysseyCart! 👋</Text>
+      <Text style={styles.heading}>Welcome to OdysseyCart</Text>
       <Text style={styles.paragraph}>
-        Hi {name}, thanks for creating your account. We're excited to have you
-        on board. Explore our curated collection of premium products and enjoy a
-        seamless shopping experience.
+        Hi {name}, thank you for creating an account with us. From your account
+        dashboard you can save shipping addresses, manage your wishlist, and
+        track orders from checkout to delivery.
       </Text>
 
-      {/* ── Feature Highlights ── */}
+      {/* ── Store Commitments ── */}
       <Section style={{ margin: "24px 0" }}>
         {HIGHLIGHTS.map((item, index) => (
           <Section
@@ -44,11 +53,12 @@ export function WelcomeEmail({ name }: WelcomeEmailProps) {
               marginBottom: "4px",
             }}
           >
-            <Text style={{ margin: 0, fontSize: "14px", color: colors.slate900 }}>
-              <span style={{ marginRight: "8px" }}>{item.emoji}</span>
+            <Text
+              style={{ margin: 0, fontSize: "14px", color: colors.slate900 }}
+            >
               <strong>{item.title}</strong>
               <span style={{ color: colors.slate500 }}>
-                {" — "}
+                {": "}
                 {item.description}
               </span>
             </Text>
@@ -59,7 +69,7 @@ export function WelcomeEmail({ name }: WelcomeEmailProps) {
       {/* ── CTA Button ── */}
       <Section style={{ textAlign: "center" as const, margin: "28px 0 8px" }}>
         <Button href={`${BASE_URL}/items`} style={styles.ctaButton}>
-          Explore Collection
+          Browse the Catalog
         </Button>
       </Section>
     </BaseEmailLayout>

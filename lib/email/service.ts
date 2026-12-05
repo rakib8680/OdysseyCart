@@ -51,7 +51,7 @@ export async function sendOrderConfirmationEmail(
     const { data, error } = await client.emails.send({
       from: FROM_EMAIL,
       to: getRecipient(order.shippingInfo.email),
-      subject: `Order Confirmed — #OD-${order._id.slice(-6).toUpperCase()}`,
+      subject: `Order Confirmed (#OD-${order._id.slice(-6).toUpperCase()})`,
       react: OrderConfirmationEmail({ order }),
     });
 
@@ -90,7 +90,7 @@ export async function sendOrderStatusUpdateEmail(
     const { data, error } = await client.emails.send({
       from: FROM_EMAIL,
       to: getRecipient(order.shippingInfo.email),
-      subject: `Order ${statusLabel} — #OD-${order._id.slice(-6).toUpperCase()}`,
+      subject: `Order ${statusLabel} (#OD-${order._id.slice(-6).toUpperCase()})`,
       react: OrderStatusUpdateEmail({
         orderId: order._id,
         customerName: order.shippingInfo.fullName,
@@ -132,7 +132,7 @@ export async function sendWelcomeEmail(user: {
     const { data, error } = await client.emails.send({
       from: FROM_EMAIL,
       to: getRecipient(user.email),
-      subject: "Welcome to OdysseyCart! 🎉",
+      subject: "Welcome to OdysseyCart",
       react: WelcomeEmail({ name: user.name }),
     });
 
@@ -169,7 +169,7 @@ export async function sendContactSupportEmail(
       from: FROM_EMAIL,
       to: getRecipient("rakib.cst.1st@gmail.com"),
       replyTo: payload.email,
-      subject: `[Support Request] ${payload.subject} — ${payload.name}`,
+      subject: `[Support Request] ${payload.subject} (${payload.name})`,
       react: ContactFormEmail(payload),
     });
 
