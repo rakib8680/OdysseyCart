@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, useCallback } from "react";
 import { useRouter } from "next/navigation";
-import { Search, X, CornerDownLeft, Sparkles } from "lucide-react";
+import { Search, X, CornerDownLeft } from "lucide-react";
 import { POPULAR_SEARCH_TERMS } from "@/lib/config/navigation";
 import { cn } from "@/lib/utils";
 
@@ -165,10 +165,9 @@ export function SearchOverlay({
 
           {/* Popular Search Suggestions */}
           <div className="pt-4 mt-2 border-t border-slate-100 flex flex-wrap items-center gap-2">
-            <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-400 mr-1">
-              <Sparkles className="w-3 h-3 text-emerald-500" />
-              <span>Popular:</span>
-            </div>
+            <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mr-1">
+              Popular:
+            </span>
             {POPULAR_SEARCH_TERMS.map((term) => (
               <button
                 key={term}

@@ -1,4 +1,4 @@
-import { ChevronRight, Sparkles } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import Link from "next/link";
 
 // ==========================================
@@ -67,8 +67,7 @@ export function CollectionHero({
       </nav>
 
       {/* Pill Badge */}
-      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-100 text-emerald-700 text-xs font-semibold uppercase tracking-wider">
-        <Sparkles className="w-3.5 h-3.5" />
+      <div className="inline-flex items-center px-3 py-1 rounded-full bg-emerald-50 border border-emerald-100 text-emerald-700 text-xs font-semibold uppercase tracking-wider">
         <span>Catalog</span>
       </div>
 

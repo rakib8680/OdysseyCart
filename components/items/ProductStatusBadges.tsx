@@ -1,7 +1,6 @@
 import { getProductBadges, ProductBadgeInfo } from "@/lib/utils/productBadges";
 import { Product } from "@/lib/types/product";
 import { cn } from "@/lib/utils";
-import { Zap } from "lucide-react";
 
 interface ProductStatusBadgesProps {
   product: Product;
@@ -35,10 +34,9 @@ export function ProductStatusBadges({ product, className }: ProductStatusBadgesP
           return (
             <span
               key={badge.type}
-              className="bg-amber-600 text-white text-[10px] sm:text-xs font-bold px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full shadow-xs inline-flex items-center gap-0.5"
+              className="bg-amber-600 text-white text-[10px] sm:text-xs font-bold px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full shadow-xs"
             >
-              <Zap className="w-3 h-3 text-white fill-white shrink-0" />
-              <span>{badge.label}</span>
+              {badge.label}
             </span>
           );
         }

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import type { CategoryDirectoryItem } from "@/lib/config/products";
 import { CATEGORY_FALLBACK_IMAGES } from "@/lib/config/products";
 import { FALLBACK_PRODUCT_IMAGE } from "@/lib/constants/images";
@@ -41,8 +41,7 @@ export function CategoryDirectoryCard({ category }: CategoryDirectoryCardProps) 
       {/* 3. Top Badges & Counters */}
       <div className="relative z-10 flex items-center justify-between gap-2">
         {/* Live Item Count Badge */}
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/15 backdrop-blur-md text-white rounded-full text-xs font-semibold border border-white/20 shadow-xs">
-          <Sparkles className="w-3 h-3 text-emerald-400 shrink-0" />
+        <span className="inline-flex items-center px-3 py-1 bg-white/15 backdrop-blur-md text-white rounded-full text-xs font-semibold border border-white/20 shadow-xs">
           <span>
             {category.itemCount} {category.itemCount === 1 ? "Product" : "Products"}
           </span>

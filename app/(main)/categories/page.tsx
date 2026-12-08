@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ChevronRight, Layers, Sparkles } from "lucide-react";
+import { ChevronRight, Layers } from "lucide-react";
 import { getCategoryDirectoryData } from "@/lib/data/products";
 import { CategoryDirectoryCard } from "@/components/categories/CategoryDirectoryCard";
 import { constructMetadata } from "@/lib/utils/seo";
@@ -34,10 +34,7 @@ export default async function CategoriesPage() {
             aria-label="Breadcrumbs"
             className="flex items-center gap-1.5 text-xs text-slate-500 font-medium mb-4"
           >
-            <Link
-              href="/"
-              className="hover:text-slate-900 transition-colors"
-            >
+            <Link href="/" className="hover:text-slate-900 transition-colors">
               Home
             </Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-400" />

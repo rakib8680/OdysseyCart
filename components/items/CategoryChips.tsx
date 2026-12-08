@@ -1,7 +1,6 @@
 "use client";
 
 import { cn } from "@/lib/utils";
-import { Sparkles } from "lucide-react";
 
 interface CategoryChipsProps {
   categories: string[];
@@ -28,13 +27,12 @@ export function CategoryChips({
           type="button"
           onClick={() => onSelectCategory("")}
           className={cn(
-            "inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all cursor-pointer border",
+            "inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all cursor-pointer border",
             selectedCategory === ""
               ? "bg-slate-900 text-white border-slate-900 shadow-xs"
-              : "bg-white text-slate-600 border-slate-200/80 hover:bg-slate-50 hover:text-slate-900 hover:border-slate-300"
+              : "bg-white text-slate-600 border-slate-200/80 hover:bg-slate-50 hover:text-slate-900 hover:border-slate-300",
           )}
         >
-          <Sparkles className="w-3 h-3" />
           <span>All Items</span>
         </button>
 
@@ -51,7 +49,7 @@ export function CategoryChips({
                 "px-3.5 py-1.5 rounded-full text-xs font-medium transition-all cursor-pointer border whitespace-nowrap",
                 isSelected
                   ? "bg-slate-900 text-white border-slate-900 shadow-xs font-semibold"
-                  : "bg-white text-slate-600 border-slate-200/80 hover:bg-slate-50 hover:text-slate-900 hover:border-slate-300"
+                  : "bg-white text-slate-600 border-slate-200/80 hover:bg-slate-50 hover:text-slate-900 hover:border-slate-300",
               )}
             >
               {cat}

@@ -1,6 +1,6 @@
 "use client";
 
-import { Truck, PartyPopper } from "lucide-react";
+import { Truck, CheckCircle2 } from "lucide-react";
 import { SHIPPING_THRESHOLD, formatPrice } from "@/lib/utils/pricing";
 
 // Re-export for backward compatibility (CartDrawer imports this)
@@ -27,7 +27,7 @@ export function ShippingProgress({ subtotal }: ShippingProgressProps) {
       <div className="flex items-center gap-1.5 sm:gap-2 mb-2 sm:mb-3">
         {isUnlocked ? (
           <>
-            <PartyPopper className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-emerald-500 shrink-0" />
+            <CheckCircle2 className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-emerald-600 shrink-0" />
             <p className="text-xs sm:text-sm font-semibold text-emerald-700">
               You qualify for free shipping
             </p>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Plus, Trash2, Sparkles } from "lucide-react";
+import { Plus, Trash2, Check } from "lucide-react";
 import { VariantOptionForm, VariantForm } from "./types";
 import { FormInput } from "@/components/form/FormInput";
 import { Input } from "@/components/ui/input";
@@ -216,7 +216,7 @@ export default function VariantSection({
               Generated Variants Matrix ({variants.length})
             </span>
             <span className="text-xs text-slate-500 flex items-center gap-1">
-              <Sparkles className="w-3.5 h-3.5 text-emerald-600" /> Auto-synced
+              <Check className="w-3.5 h-3.5 text-emerald-600" /> Auto-synced
             </span>
           </div>
 

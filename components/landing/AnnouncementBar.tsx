@@ -2,13 +2,20 @@
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
-import { X, ChevronLeft, ChevronRight, Sparkles, Truck, ShieldCheck } from "lucide-react";
+import {
+  X,
+  ChevronLeft,
+  ChevronRight,
+  Tag,
+  Truck,
+  ShieldCheck,
+} from "lucide-react";
 import { STORAGE_KEYS } from "@/lib/constants/storage";
 import { STORE_POLICIES } from "@/lib/config/store";
 
 interface Announcement {
   id: string;
-  icon: typeof Sparkles;
+  icon: typeof Tag;
   highlight: string;
   text: string;
   linkText: string;
@@ -26,7 +33,7 @@ const ANNOUNCEMENTS: Announcement[] = [
   },
   {
     id: "new-drop",
-    icon: Sparkles,
+    icon: Tag,
     highlight: "New Arrivals",
     text: "latest furniture, audio, and workspace additions",
     linkText: "View New",
@@ -80,7 +87,9 @@ export function AnnouncementBar() {
   };
 
   const handlePrev = () => {
-    setCurrentIndex((prev) => (prev - 1 + ANNOUNCEMENTS.length) % ANNOUNCEMENTS.length);
+    setCurrentIndex(
+      (prev) => (prev - 1 + ANNOUNCEMENTS.length) % ANNOUNCEMENTS.length,
+    );
   };
 
   const handleNext = () => {

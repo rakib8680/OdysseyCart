@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Sparkles, LayoutGrid } from "lucide-react";
+import { ArrowRight, LayoutGrid } from "lucide-react";
 import { MegaMenuActionPill } from "@/lib/config/navigation";
 import { STORE_POLICIES } from "@/lib/config/store";
 import { cn } from "@/lib/utils";
@@ -31,11 +31,7 @@ export function MegaMenuActionBar({
         {actions.map((action) => {
           const isPrimary = action.variant === "primary";
           const IconComponent =
-            action.icon === "grid"
-              ? LayoutGrid
-              : action.icon === "sparkles"
-              ? Sparkles
-              : ArrowRight;
+          action.icon === "grid" ? LayoutGrid : ArrowRight;
 
           return (
             <Link
@@ -46,7 +42,7 @@ export function MegaMenuActionBar({
                 "inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-150 group/pill select-none shadow-2xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900/20",
                 isPrimary
                   ? "bg-slate-900 text-white hover:bg-slate-800 hover:shadow-xs active:scale-[0.98]"
-                  : "bg-white text-slate-700 border border-slate-200/80 hover:bg-slate-50 hover:border-slate-300 hover:text-slate-900 active:scale-[0.98]"
+                  : "bg-white text-slate-700 border border-slate-200/80 hover:bg-slate-50 hover:border-slate-300 hover:text-slate-900 active:scale-[0.98]",
               )}
             >
               <span>{action.label}</span>
@@ -54,10 +50,9 @@ export function MegaMenuActionBar({
                 className={cn(
                   "w-3.5 h-3.5 transition-transform duration-150",
                   action.icon === "arrow" && "group-hover/pill:translate-x-0.5",
-                  action.icon === "sparkles" && "text-amber-400",
                   isPrimary
                     ? "text-slate-300 group-hover/pill:text-white"
-                    : "text-slate-400 group-hover/pill:text-slate-700"
+                    : "text-slate-400 group-hover/pill:text-slate-700",
                 )}
               />
             </Link>
@@ -71,7 +66,10 @@ export function MegaMenuActionBar({
           Free standard shipping on orders over{" "}
           {STORE_POLICIES.freeShippingThresholdLabel}
         </span>
-        <span className="w-1 h-1 rounded-full bg-slate-300" aria-hidden="true" />
+        <span
+          className="w-1 h-1 rounded-full bg-slate-300"
+          aria-hidden="true"
+        />
         <span>{STORE_POLICIES.returnWindowDays}-day returns</span>
       </div>
     </div>

@@ -77,7 +77,7 @@ export interface MegaMenuActionPill {
   label: string;
   href: string;
   variant: "primary" | "secondary";
-  icon?: "arrow" | "sparkles" | "grid";
+  icon?: "arrow" | "grid";
 }
 
 export interface MegaMenuConfig {

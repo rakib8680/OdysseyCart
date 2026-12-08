@@ -5,7 +5,6 @@ import { ProductQuickViewModal } from "@/components/items/ProductQuickViewModal"
 import { useQuickView } from "@/hooks/useQuickView";
 import { useWishlistIds } from "@/hooks/useWishlistIds";
 import { Product } from "@/lib/types/product";
-import { Sparkles } from "lucide-react";
 
 interface RelatedProductsProps {
   items: Product[];
@@ -23,8 +22,7 @@ export default function RelatedProducts({ items }: RelatedProductsProps) {
       {/* Section Header */}
       <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-2">
         <div>
-          <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 text-[11px] font-semibold tracking-wide uppercase mb-2">
-            <Sparkles className="w-3 h-3 text-amber-500" />
+          <div className="inline-flex items-center px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 text-[11px] font-semibold tracking-wide uppercase mb-2">
             Related
           </div>
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">

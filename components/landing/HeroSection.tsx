@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import {
   getProductListings,
   getFeaturedProducts,
@@ -80,8 +80,7 @@ export async function HeroSection() {
           {/* =============================================================== */}
           <div className="lg:col-span-6 space-y-6 sm:space-y-7 text-center lg:text-left">
             {/* Seasonal Collection Kicker Badge */}
-            <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 bg-linear-to-r from-emerald-50 via-teal-50/60 to-emerald-50/40 text-emerald-900 rounded-full text-[10.5px] sm:text-xs font-semibold uppercase tracking-normal sm:tracking-wider border border-emerald-200/70 shadow-2xs whitespace-nowrap max-w-full">
-              <Sparkles className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-emerald-600 shrink-0" />
+            <div className="inline-flex items-center px-3 sm:px-3.5 py-1 sm:py-1.5 bg-linear-to-r from-emerald-50 via-teal-50/60 to-emerald-50/40 text-emerald-900 rounded-full text-[10.5px] sm:text-xs font-semibold uppercase tracking-normal sm:tracking-wider border border-emerald-200/70 shadow-2xs whitespace-nowrap max-w-full">
               <span>
                 New Arrivals <span className="hidden sm:inline">In Stock </span>• Free Shipping Over {STORE_POLICIES.freeShippingThresholdLabel}
               </span>

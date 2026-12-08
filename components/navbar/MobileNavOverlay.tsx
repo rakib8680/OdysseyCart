@@ -20,7 +20,7 @@ import {
   Lamp,
   Briefcase,
   Footprints,
-  Sparkles,
+  LayoutGrid,
 } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
 import { useCart } from "@/contexts/CartContext";
@@ -228,7 +228,7 @@ export function MobileNavOverlay({
                     <div className="grid grid-cols-2 gap-2 pt-1 pb-3 animate-in fade-in duration-200">
                       {PRODUCT_CATEGORIES.map((cat) => {
                         const IconComponent =
-                          CATEGORY_ICON_MAP[cat.id] || Sparkles;
+                          CATEGORY_ICON_MAP[cat.id] || LayoutGrid;
 
                         return (
                           <Link
