@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ChevronRight, Layers } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import { getCategoryDirectoryData } from "@/lib/data/products";
 import { CategoryDirectoryCard } from "@/components/categories/CategoryDirectoryCard";
 import { constructMetadata } from "@/lib/utils/seo";
@@ -28,7 +28,7 @@ export default async function CategoriesPage() {
     <div className="min-h-screen bg-slate-50/50">
       <div className="app-container pt-8 sm:pt-10 pb-24 sm:pb-32">
         {/* 1. Header & Breadcrumbs Shell */}
-        <div className="max-w-3xl mb-10 sm:mb-12">
+        <div className="pb-6 mb-8 sm:mb-10 border-b border-slate-200/80">
           {/* Breadcrumb Navigation */}
           <nav
             aria-label="Breadcrumbs"
@@ -41,24 +41,20 @@ export default async function CategoriesPage() {
             <span className="text-slate-900 font-semibold">Categories</span>
           </nav>
 
-          {/* Department Count Pill */}
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-emerald-50 text-emerald-800 rounded-full text-xs font-semibold uppercase tracking-wider border border-emerald-200/70 mb-3 shadow-2xs">
-            <Layers className="w-3.5 h-3.5 text-emerald-600" />
-            <span>
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div className="max-w-2xl">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-slate-900 tracking-tight leading-tight">
+                All Departments
+              </h1>
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed mt-2">
+                Browse furniture, audio, workspace tech, lighting, carry, and
+                footwear.
+              </p>
+            </div>
+            <p className="text-xs sm:text-sm font-medium text-slate-500 tabular-nums shrink-0">
               {categories.length} Departments · {totalProducts} Products
-            </span>
+            </p>
           </div>
-
-          {/* Main Title */}
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-slate-900 tracking-tight leading-tight">
-            All Departments
-          </h1>
-
-          {/* Subtitle */}
-          <p className="text-slate-600 text-sm sm:text-base leading-relaxed mt-2.5">
-            Browse furniture, audio, workspace tech, lighting, carry, and
-            footwear.
-          </p>
         </div>
 
         {/* 2. Responsive Photographic Department Grid */}

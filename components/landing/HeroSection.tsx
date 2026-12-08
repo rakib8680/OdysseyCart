@@ -9,7 +9,6 @@ import { PRODUCT_CATEGORIES } from "@/lib/config/products";
 import { formatPrice, calculateDiscountedPrice } from "@/lib/utils/pricing";
 import { getProductImageUrl } from "@/lib/utils/productImages";
 import { HOMEPAGE_TOKENS } from "@/lib/config/homepage";
-import { STORE_POLICIES } from "@/lib/config/store";
 
 /**
  * HeroSection Component (Server Component)
@@ -79,13 +78,6 @@ export async function HeroSection() {
           {/* LEFT COLUMN: RETAIL BRAND INVITATION & DEPARTMENT GATEWAYS      */}
           {/* =============================================================== */}
           <div className="lg:col-span-6 space-y-6 sm:space-y-7 text-center lg:text-left">
-            {/* Seasonal Collection Kicker Badge */}
-            <div className="inline-flex items-center px-3 sm:px-3.5 py-1 sm:py-1.5 bg-linear-to-r from-emerald-50 via-teal-50/60 to-emerald-50/40 text-emerald-900 rounded-full text-[10.5px] sm:text-xs font-semibold uppercase tracking-normal sm:tracking-wider border border-emerald-200/70 shadow-2xs whitespace-nowrap max-w-full">
-              <span>
-                New Arrivals <span className="hidden sm:inline">In Stock </span>• Free Shipping Over {STORE_POLICIES.freeShippingThresholdLabel}
-              </span>
-            </div>
-
             {/* Headline */}
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.1] sm:leading-[1.08]">
               Objects for Work, <br className="hidden sm:inline" />

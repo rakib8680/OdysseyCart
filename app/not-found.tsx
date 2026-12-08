@@ -240,10 +240,9 @@ export default function NotFound() {
           </div>
 
           {/* Heading Messages */}
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-50 text-emerald-700 rounded-full text-xs font-semibold uppercase tracking-wider border border-emerald-100 mb-4 animate-fade-in">
-            <Compass className="w-3.5 h-3.5 animate-spin [animation-duration:10s]" />
-            Error 404 — Path Unresolved
-          </div>
+          <p className="text-xs font-semibold uppercase tracking-widest text-slate-500 mb-3">
+            404 — Page Not Found
+          </p>
           <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-slate-900 mb-4">
             Destination <span className="text-emerald-600">Uncharted</span>
           </h1>

@@ -2,7 +2,6 @@ import { Metadata } from "next";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { ContactInfo } from "@/components/contact/ContactInfo";
 import { FaqAccordion } from "@/components/contact/FaqAccordion";
-import { Headset } from "lucide-react";
 
 import { constructMetadata } from "@/lib/utils/seo";
 
@@ -17,13 +16,8 @@ export default function ContactPage() {
   return (
     <div className="min-h-screen bg-transparent dark:bg-slate-950 py-12 transition-colors">
       <div className="app-container space-y-12">
-        {/* ── Editorial Header Banner ── */}
-        <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100/80 dark:bg-emerald-950/80 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 text-xs font-semibold uppercase tracking-wider">
-            <Headset className="w-3.5 h-3.5" />
-            <span>Support</span>
-          </div>
-
+        {/* ── Header ── */}
+        <div className="text-center max-w-3xl mx-auto space-y-3">
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             Contact Support
           </h1>

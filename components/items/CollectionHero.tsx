@@ -35,7 +35,7 @@ export function CollectionHero({
 
   const hasCounts = totalCount !== undefined;
   const displayShowing =
-    showingCount !== undefined ? showingCount : totalCount ?? 0;
+    showingCount !== undefined ? showingCount : (totalCount ?? 0);
 
   return (
     <div className="space-y-4 mb-8">
@@ -57,19 +57,12 @@ export function CollectionHero({
               Products
             </Link>
             <ChevronRight className="w-3.5 h-3.5" />
-            <span className="text-slate-600 font-medium">
-              {activeCategory}
-            </span>
+            <span className="text-slate-600 font-medium">{activeCategory}</span>
           </>
         ) : (
           <span className="text-slate-600 font-medium">Products</span>
         )}
       </nav>
-
-      {/* Pill Badge */}
-      <div className="inline-flex items-center px-3 py-1 rounded-full bg-emerald-50 border border-emerald-100 text-emerald-700 text-xs font-semibold uppercase tracking-wider">
-        <span>Catalog</span>
-      </div>
 
       {/* Title */}
       <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight capitalize">
@@ -99,4 +92,3 @@ export function CollectionHero({
     </div>
   );
 }
-
