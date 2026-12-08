@@ -103,7 +103,7 @@ export function StickyBuyBar({
                 </span>
               ) : inventory.totalStock <= 5 ? (
                 <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-700 border border-amber-200/80">
-                  <span className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-ping"></span>
+                  <span className="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
                   Only {inventory.totalStock} Left
                 </span>
               ) : (

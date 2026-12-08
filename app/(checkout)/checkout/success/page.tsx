@@ -79,8 +79,8 @@ function SuccessContent() {
   return (
     <div className="min-h-[60vh] flex flex-col items-center justify-center text-center px-4">
       {/* Success Icon */}
-      <div className="w-20 h-20 rounded-full bg-emerald-100 flex items-center justify-center mb-6 animate-bounce">
-        <CheckCircle className="w-10 h-10 text-emerald-600" />
+      <div className="w-16 h-16 rounded-full bg-emerald-50 border border-emerald-100 flex items-center justify-center mb-6">
+        <CheckCircle className="w-8 h-8 text-emerald-600" />
       </div>
 
       {/* Heading */}

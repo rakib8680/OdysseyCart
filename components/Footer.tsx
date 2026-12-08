@@ -22,7 +22,7 @@ export function Footer() {
               href="/"
               className="flex items-center space-x-2 text-white mb-6 group"
             >
-              <Compass className="w-6 h-6 text-emerald-500 transition-transform group-hover:rotate-180 duration-700" />
+              <Compass className="w-6 h-6 text-emerald-500" />
               <span className="font-bold text-xl tracking-tight">
                 OdysseyCart.
               </span>
