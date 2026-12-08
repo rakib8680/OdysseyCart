@@ -35,9 +35,7 @@ export function DashboardQuickLinks({
               href={item.href}
               className="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-200 hover:border-emerald-300 hover:shadow-sm transition-all duration-200 group"
             >
-              <div className="w-10 h-10 rounded-xl bg-emerald-50 flex items-center justify-center group-hover:bg-emerald-100 transition-colors">
-                <Icon className="w-5 h-5 text-emerald-600" />
-              </div>
+              <Icon className="w-5 h-5 text-slate-500 group-hover:text-slate-900 transition-colors shrink-0" />
               <div>
                 <p className="text-sm font-semibold text-slate-900">
                   {item.label}

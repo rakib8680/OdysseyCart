@@ -22,46 +22,40 @@ export function AccountInfoCard({ user, dbUser }: AccountInfoCardProps) {
 
       <div className="grid sm:grid-cols-3 gap-4">
         {/* Email */}
-        <div className="flex items-start gap-3">
-          <div className="w-9 h-9 rounded-lg bg-slate-100 flex items-center justify-center shrink-0">
-            <Mail className="w-4 h-4 text-slate-500" />
-          </div>
-          <div className="min-w-0">
-            <p className="text-xs text-slate-500">Email</p>
-            <p className="text-sm font-medium text-slate-900 truncate">
-              {user?.email || "—"}
-            </p>
-          </div>
+        <div className="min-w-0">
+          <p className="text-xs text-slate-500 flex items-center gap-1.5 mb-1">
+            <Mail className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+            Email
+          </p>
+          <p className="text-sm font-medium text-slate-900 truncate">
+            {user?.email || "—"}
+          </p>
         </div>
 
         {/* Member Since */}
-        <div className="flex items-start gap-3">
-          <div className="w-9 h-9 rounded-lg bg-slate-100 flex items-center justify-center shrink-0">
-            <Calendar className="w-4 h-4 text-slate-500" />
-          </div>
-          <div>
-            <p className="text-xs text-slate-500">Member Since</p>
-            <p className="text-sm font-medium text-slate-900">{memberSince}</p>
-          </div>
+        <div>
+          <p className="text-xs text-slate-500 flex items-center gap-1.5 mb-1">
+            <Calendar className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+            Member Since
+          </p>
+          <p className="text-sm font-medium text-slate-900">{memberSince}</p>
         </div>
 
         {/* Role */}
-        <div className="flex items-start gap-3">
-          <div className="w-9 h-9 rounded-lg bg-slate-100 flex items-center justify-center shrink-0">
-            <Shield className="w-4 h-4 text-slate-500" />
-          </div>
-          <div>
-            <p className="text-xs text-slate-500">Role</p>
-            <span
-              className={`inline-block mt-0.5 text-xs font-bold px-2 py-0.5 rounded-full ${
-                dbUser?.role === "admin"
-                  ? "bg-amber-100 text-amber-700"
-                  : "bg-emerald-100 text-emerald-700"
-              }`}
-            >
-              {dbUser?.role === "admin" ? "Admin" : "Customer"}
-            </span>
-          </div>
+        <div>
+          <p className="text-xs text-slate-500 flex items-center gap-1.5 mb-1">
+            <Shield className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+            Role
+          </p>
+          <span
+            className={`inline-block text-xs font-bold px-2 py-0.5 rounded-full ${
+              dbUser?.role === "admin"
+                ? "bg-amber-100 text-amber-700"
+                : "bg-emerald-100 text-emerald-700"
+            }`}
+          >
+            {dbUser?.role === "admin" ? "Admin" : "Customer"}
+          </span>
         </div>
       </div>
     </div>

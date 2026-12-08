@@ -8,7 +8,7 @@ import { auth } from "@/lib/firebase/config";
 import { Button } from "@/components/ui/button";
 import { Spinner } from "@/components/ui/Spinner";
 import { toast } from "sonner";
-import { Lock, ExternalLink } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { STORAGE_KEYS } from "@/lib/constants/storage";
 
 // ==========================================
@@ -41,8 +41,7 @@ export function SecuritySection() {
 
   return (
     <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6">
-      <h2 className="text-sm font-semibold text-slate-900 mb-4 flex items-center gap-2">
-        <Lock className="w-4 h-4 text-slate-500" />
+      <h2 className="text-sm font-semibold text-slate-900 mb-4">
         Security
       </h2>
 

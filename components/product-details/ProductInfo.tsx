@@ -1,6 +1,5 @@
 "use client";
 import { Badge } from "@/components/ui/badge";
-import { Tag } from "lucide-react";
 import { Product, Variant } from "@/lib/types/product";
 import { StarRating } from "@/components/reviews/StarRating";
 import {
@@ -14,7 +13,10 @@ interface ProductInfoProps {
   selectedVariant?: Variant | null;
 }
 
-export default function ProductInfo({ product, selectedVariant }: ProductInfoProps) {
+export default function ProductInfo({
+  product,
+  selectedVariant,
+}: ProductInfoProps) {
   const hasDiscount = product.discount > 0;
   const basePrice = selectedVariant?.price ?? product.price;
   const discountedPrice = calculateDiscountedPrice(basePrice, product.discount);
@@ -111,9 +113,8 @@ export default function ProductInfo({ product, selectedVariant }: ProductInfoPro
           {product.tags.map((tag: string, i: number) => (
             <span
               key={i}
-              className="inline-flex items-center gap-1 px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-medium"
+              className="inline-flex items-center px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-medium"
             >
-              <Tag className="w-3 h-3" />
               {tag}
             </span>
           ))}

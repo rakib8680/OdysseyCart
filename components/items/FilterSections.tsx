@@ -6,7 +6,7 @@ import { FormSelect } from "@/components/form/FormSelect";
 import { SORT_CONFIG, PRICE_PRESETS } from "@/lib/config/products";
 import { ProductFilters } from "@/lib/types/product";
 import { useDebouncedCallback } from "@/hooks/useDebounce";
-import { Check, RotateCcw, DollarSign, Tag } from "lucide-react";
+import { Check, RotateCcw } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 export interface FilterSectionsProps {
@@ -82,9 +82,8 @@ export function FilterSections({
     <div className="space-y-6 text-sm">
       {/* 1. CATEGORY FILTER */}
       <div className="space-y-3">
-        <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-400">
-          <Tag className="w-3.5 h-3.5" />
-          <span>Category</span>
+        <div className="text-xs font-bold uppercase tracking-wider text-slate-400">
+          Category
         </div>
         <div className="space-y-1">
           <button
@@ -128,9 +127,8 @@ export function FilterSections({
       {/* 2. PRICE RANGE FILTER */}
       <div className="space-y-3">
         <div className="flex items-center justify-between">
-          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-400">
-            <DollarSign className="w-3.5 h-3.5" />
-            <span>Price Range</span>
+          <div className="text-xs font-bold uppercase tracking-wider text-slate-400">
+            Price Range
           </div>
           {(filters.minPrice || filters.maxPrice) && (
             <button

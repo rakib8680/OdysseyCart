@@ -9,7 +9,7 @@ import {
   SheetFooter,
 } from "@/components/ui/sheet";
 import Link from "next/link";
-import { ShoppingCart, ArrowRight, ShoppingBag, Lock } from "lucide-react";
+import { ArrowRight, ShoppingBag, Lock } from "lucide-react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { AnimatePresence } from "framer-motion";
 import { CartItem } from "./CartItem";
@@ -48,8 +48,7 @@ export function CartDrawer() {
       <SheetContent className="flex flex-col w-full sm:max-w-lg bg-white overflow-hidden p-0">
         {/* Header */}
         <SheetHeader className="px-3 py-3 sm:px-6 sm:py-6 border-b border-slate-100 shrink-0 bg-white">
-          <SheetTitle className="flex items-center gap-1.5 sm:gap-2 text-base sm:text-2xl font-bold">
-            <ShoppingCart className="w-4 h-4 sm:w-6 sm:h-6" />
+          <SheetTitle className="flex items-center gap-2 text-base sm:text-2xl font-bold">
             Your Cart
             {items.length > 0 && (
               <span className="text-xs sm:text-sm font-normal text-slate-400">

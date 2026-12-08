@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ChevronDown, HelpCircle } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { STORE_POLICIES } from "@/lib/config/store";
 
 interface FaqItem {
@@ -50,12 +50,9 @@ export function FaqAccordion() {
 
   return (
     <div className="space-y-3">
-      <div className="flex items-center gap-2 mb-4">
-        <HelpCircle className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
-        <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-          Frequently Asked Questions
-        </h2>
-      </div>
+      <h2 className="text-lg font-bold text-slate-900 dark:text-white mb-4">
+        Frequently Asked Questions
+      </h2>
 
       <div className="divide-y divide-slate-200 dark:divide-slate-800 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 overflow-hidden shadow-xs">
         {FAQ_ITEMS.map((item, idx) => {

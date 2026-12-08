@@ -38,9 +38,7 @@ export function ContactInfo() {
             key={idx}
             className="p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 shadow-xs hover:border-slate-300 dark:hover:border-slate-700 transition-colors"
           >
-            <div className="w-10 h-10 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-100 dark:border-emerald-900/50 flex items-center justify-center text-emerald-600 dark:text-emerald-400 mb-3">
-              <Icon className="w-5 h-5" />
-            </div>
+            <Icon className="w-4 h-4 text-slate-600 dark:text-slate-400 mb-3" />
             <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-1">
               {card.title}
             </h3>

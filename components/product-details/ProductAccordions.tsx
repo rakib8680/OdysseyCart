@@ -7,7 +7,6 @@ import {
   Sliders,
   FileText,
   Truck,
-  Tag,
   ShieldCheck,
   RotateCcw,
   Package,
@@ -133,16 +132,13 @@ export function ProductAccordions({
           {/* Tags */}
           {product.tags && product.tags.length > 0 && (
             <div className="pt-3 border-t border-slate-100">
-              <p className="text-xs font-semibold text-slate-700 mb-2">
-                Tags
-              </p>
+              <p className="text-xs font-semibold text-slate-700 mb-2">Tags</p>
               <div className="flex flex-wrap gap-1.5">
                 {product.tags.map((tag: string, idx: number) => (
                   <span
                     key={idx}
-                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600"
+                    className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600"
                   >
-                    <Tag className="w-3 h-3 text-slate-400" />
                     {tag}
                   </span>
                 ))}

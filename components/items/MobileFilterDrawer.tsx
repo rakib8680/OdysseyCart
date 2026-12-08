@@ -49,12 +49,9 @@ export function MobileFilterDrawer({
       >
         {/* Header */}
         <SheetHeader className="p-4 pr-12 border-b border-slate-100 flex flex-row items-center justify-between">
-          <div className="flex items-center gap-2">
-            <SlidersHorizontal className="w-4 h-4 text-slate-800" />
-            <SheetTitle className="text-sm font-bold text-slate-900">
-              Filter Products
-            </SheetTitle>
-          </div>
+          <SheetTitle className="text-sm font-bold text-slate-900">
+            Filter Products
+          </SheetTitle>
           {activeFilterCount > 0 && (
             <span className="inline-flex items-center justify-center px-2 py-0.5 text-[10px] font-bold rounded-full bg-emerald-100 text-emerald-800">
               {activeFilterCount} active

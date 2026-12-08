@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { ContactInfo } from "@/components/contact/ContactInfo";
 import { FaqAccordion } from "@/components/contact/FaqAccordion";
-import { MessageSquare, Headset } from "lucide-react";
+import { Headset } from "lucide-react";
 
 import { constructMetadata } from "@/lib/utils/seo";
 
@@ -39,12 +39,9 @@ export default function ContactPage() {
           {/* Left Column: Support Channels & FAQ */}
           <div className="lg:col-span-6 space-y-8">
             <div>
-              <div className="flex items-center gap-2 mb-4">
-                <MessageSquare className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
-                <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-                  Support Details
-                </h2>
-              </div>
+              <h2 className="text-lg font-bold text-slate-900 dark:text-white mb-4">
+                Support Details
+              </h2>
               <ContactInfo />
             </div>
 

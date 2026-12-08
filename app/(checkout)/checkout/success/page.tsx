@@ -8,7 +8,6 @@ import { useCart } from "@/contexts/CartContext";
 import {
   CheckCircle,
   XCircle,
-  Package,
   ArrowRight,
   ShoppingBag,
 } from "lucide-react";
@@ -111,9 +110,8 @@ function SuccessContent() {
         </Link>
         <Link
           href="/"
-          className="px-6 h-12 border border-slate-300 text-slate-700 rounded-xl text-sm font-bold hover:border-emerald-500 hover:text-emerald-600 transition-colors inline-flex items-center justify-center gap-2"
+          className="px-6 h-12 border border-slate-300 text-slate-700 rounded-xl text-sm font-bold hover:border-emerald-500 hover:text-emerald-600 transition-colors inline-flex items-center justify-center"
         >
-          <Package className="w-4 h-4" />
           Back to Home
         </Link>
       </div>

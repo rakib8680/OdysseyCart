@@ -34,13 +34,11 @@ export function TrustStrip({
                 role="listitem"
                 className="group flex items-center gap-3.5 sm:gap-4 md:px-6 first:md:pl-0 last:md:pr-0"
               >
-                {/* Icon Container */}
-                <div
+                {/* Icon */}
+                <Icon
                   aria-hidden="true"
-                  className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center text-slate-700 group-hover:bg-emerald-50 group-hover:text-emerald-600 group-hover:border-emerald-200 group-hover:scale-105 transition-all duration-300 shrink-0 shadow-xs"
-                >
-                  <Icon className="w-4 h-4 sm:w-5 sm:h-5 transition-transform duration-300" />
-                </div>
+                  className="w-5 h-5 text-slate-700 group-hover:text-emerald-600 transition-colors shrink-0"
+                />
 
                 {/* Text Content */}
                 <div className="min-w-0">
