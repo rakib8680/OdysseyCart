@@ -5,7 +5,13 @@ import { useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useRef, useState } from "react";
 
 import { useCart } from "@/contexts/CartContext";
-import { CheckCircle, Package, ArrowRight, ShoppingBag } from "lucide-react";
+import {
+  CheckCircle,
+  XCircle,
+  Package,
+  ArrowRight,
+  ShoppingBag,
+} from "lucide-react";
 import Link from "next/link";
 import { PageLoader } from "@/components/ui/PageLoader";
 
@@ -51,7 +57,7 @@ function SuccessContent() {
     return (
       <div className="min-h-[60vh] flex flex-col items-center justify-center text-center px-4">
         <div className="w-16 h-16 rounded-full bg-red-100 flex items-center justify-center mb-6">
-          <span className="text-3xl">✕</span>
+          <XCircle className="w-8 h-8 text-red-600" />
         </div>
         <h1 className="text-2xl font-bold text-slate-900 mb-2">
           Payment Failed
