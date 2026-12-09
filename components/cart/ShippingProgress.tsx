@@ -49,9 +49,7 @@ export function ShippingProgress({ subtotal }: ShippingProgressProps) {
       <div className="w-full h-1.5 sm:h-2 bg-slate-200 rounded-full overflow-hidden">
         <div
           className={`h-full rounded-full transition-all duration-500 ease-out ${
-            isUnlocked
-              ? "bg-emerald-500"
-              : "bg-linear-to-r from-slate-400 to-emerald-500"
+            isUnlocked ? "bg-emerald-600" : "bg-slate-900"
           }`}
           style={{ width: `${percentage}%` }}
         />

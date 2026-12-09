@@ -71,7 +71,7 @@ export async function HeroSection() {
     : 0;
 
   return (
-    <section className="relative w-full overflow-hidden bg-ambient-top border-b border-slate-200/60 py-12 sm:py-16 lg:py-20">
+    <section className="relative w-full overflow-hidden bg-slate-50/60 border-b border-slate-200/60 py-12 sm:py-16 lg:py-20">
       <div className={HOMEPAGE_TOKENS.container}>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* =============================================================== */}
@@ -81,7 +81,7 @@ export async function HeroSection() {
             {/* Headline */}
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.1] sm:leading-[1.08]">
               Objects for Work, <br className="hidden sm:inline" />
-              <span className="bg-linear-to-r from-emerald-800 via-emerald-600 to-teal-800 bg-clip-text text-transparent">
+              <span className="text-emerald-700">
                 Home &amp; Daily Carry.
               </span>
             </h1>
@@ -141,7 +141,7 @@ export async function HeroSection() {
                   href={`/items/${primaryProduct.slug}`}
                   className="group relative bg-white border border-slate-200/80 rounded-2xl p-4 sm:p-5 flex items-center gap-4 sm:gap-6 shadow-xs hover:shadow-xl hover:border-emerald-300 transition-all duration-300"
                 >
-                  <div className="w-28 sm:w-36 h-28 sm:h-36 rounded-xl bg-linear-to-b from-slate-50/90 via-slate-50 to-slate-100/70 flex items-center justify-center p-3 shrink-0 overflow-hidden border border-slate-200/60 shadow-2xs">
+                  <div className="w-28 sm:w-36 h-28 sm:h-36 rounded-xl bg-slate-50 flex items-center justify-center p-3 shrink-0 overflow-hidden border border-slate-200/60 shadow-2xs">
                     <img
                       src={getProductImageUrl(primaryProduct.images)}
                       alt={primaryProduct.title}
@@ -198,7 +198,7 @@ export async function HeroSection() {
                     href={`/items/${secondaryProduct.slug}`}
                     className="group relative bg-white border border-slate-200/80 rounded-2xl p-4 sm:p-5 flex items-center gap-4 sm:gap-6 shadow-xs hover:shadow-xl hover:border-emerald-300 transition-all duration-300"
                   >
-                    <div className="w-28 sm:w-36 h-28 sm:h-36 rounded-xl bg-linear-to-b from-slate-50/90 via-slate-50 to-slate-100/70 flex items-center justify-center p-3 shrink-0 overflow-hidden border border-slate-200/60 shadow-2xs">
+                    <div className="w-28 sm:w-36 h-28 sm:h-36 rounded-xl bg-slate-50 flex items-center justify-center p-3 shrink-0 overflow-hidden border border-slate-200/60 shadow-2xs">
                       <img
                         src={getProductImageUrl(secondaryProduct.images)}
                         alt={secondaryProduct.title}
