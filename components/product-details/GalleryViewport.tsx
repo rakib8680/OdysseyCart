@@ -46,24 +46,16 @@ export function GalleryViewport({
     setZoomOrigin({ x, y });
   };
 
-  const hasDiscount = discount > 0;
-
   return (
     <div
       ref={containerRef}
-      className="w-full aspect-square bg-slate-50/80 rounded-3xl border border-slate-200/80 overflow-hidden flex items-center justify-center p-6 sm:p-8 relative group/gallery cursor-zoom-in select-none shadow-xs"
+      className="w-full aspect-square bg-slate-50/80 rounded-2xl border border-slate-200/80 overflow-hidden flex items-center justify-center p-6 sm:p-8 relative group/gallery cursor-zoom-in select-none shadow-xs"
       onClick={onOpenLightbox}
       onMouseEnter={() => setIsZoomed(true)}
       onMouseLeave={() => setIsZoomed(false)}
       onMouseMove={handleMouseMove}
       aria-label="Product image viewer. Click to enlarge full screen."
     >
-      {/* Discount Badge */}
-      {hasDiscount && (
-        <div className="absolute top-4 left-4 bg-red-500 text-white text-xs sm:text-sm font-bold px-3 py-1.5 rounded-full shadow-xs z-10 pointer-events-none">
-          -{discount}% OFF
-        </div>
-      )}
 
       {/* Featured Badge */}
       {isFeatured && (

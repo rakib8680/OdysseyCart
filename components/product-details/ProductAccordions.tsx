@@ -2,18 +2,9 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import {
-  ChevronDown,
-  Sliders,
-  FileText,
-  Truck,
-  ShieldCheck,
-  RotateCcw,
-  Package,
-} from "lucide-react";
+import { ChevronDown, Sliders, FileText } from "lucide-react";
 import { Product } from "@/lib/types/product";
 import { cn } from "@/lib/utils";
-import { STORE_POLICIES } from "@/lib/config/store";
 
 interface ProductAccordionsProps {
   product: Product;
@@ -124,82 +115,10 @@ export function ProductAccordions({
       title: "Description",
       icon: FileText,
       content: (
-        <div className="space-y-4 pt-1 pb-4">
+        <div className="pt-1 pb-4">
           <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
             {product.fullDescription}
           </p>
-
-          {/* Tags */}
-          {product.tags && product.tags.length > 0 && (
-            <div className="pt-3 border-t border-slate-100">
-              <p className="text-xs font-semibold text-slate-700 mb-2">Tags</p>
-              <div className="flex flex-wrap gap-1.5">
-                {product.tags.map((tag: string, idx: number) => (
-                  <span
-                    key={idx}
-                    className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            </div>
-          )}
-        </div>
-      ),
-    },
-    {
-      id: "shipping",
-      title: "Shipping, Returns & Warranty",
-      icon: Truck,
-      content: (
-        <div className="space-y-3 pt-1 pb-4">
-          <div className="grid grid-cols-1 gap-2.5">
-            {/* Delivery Info */}
-            <div className="flex items-start gap-3 p-3 rounded-xl bg-slate-50/70 border border-slate-100">
-              <Package className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" />
-              <div className="text-xs sm:text-sm">
-                <p className="font-semibold text-slate-900">
-                  {product.shippingInfo ||
-                    `Free Shipping Over ${STORE_POLICIES.freeShippingThresholdLabel}`}
-                </p>
-                <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
-                  Orders under {STORE_POLICIES.freeShippingThresholdLabel} ship
-                  for a flat {STORE_POLICIES.standardShippingCostLabel} rate.
-                  Tracking details are emailed once your order ships.
-                </p>
-              </div>
-            </div>
-
-            {/* Returns Policy */}
-            <div className="flex items-start gap-3 p-3 rounded-xl bg-slate-50/70 border border-slate-100">
-              <RotateCcw className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" />
-              <div className="text-xs sm:text-sm">
-                <p className="font-semibold text-slate-900">
-                  {STORE_POLICIES.returnWindowDays}-Day Returns
-                </p>
-                <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
-                  Return unused items in original packaging within{" "}
-                  {STORE_POLICIES.returnWindowDays} days for a full refund.
-                  Contact support with your order number to start a return.
-                </p>
-              </div>
-            </div>
-
-            {/* Warranty Coverage */}
-            <div className="flex items-start gap-3 p-3 rounded-xl bg-slate-50/70 border border-slate-100">
-              <ShieldCheck className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" />
-              <div className="text-xs sm:text-sm">
-                <p className="font-semibold text-slate-900">
-                  {product.warranty || STORE_POLICIES.defaultWarranty}
-                </p>
-                <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
-                  Covers manufacturing and material defects under normal use.
-                  Support available {STORE_POLICIES.supportHours}.
-                </p>
-              </div>
-            </div>
-          </div>
         </div>
       ),
     },

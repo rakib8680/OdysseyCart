@@ -9,7 +9,7 @@ interface ProductStatusBadgesProps {
 
 /**
  * Reusable Product Status Badges Overlay.
- * Renders "Sale", "New", "Bestseller", "Low Stock", and "Out of Stock" badges cleanly on product card images.
+ * Renders "New", "Bestseller", "Low Stock", and "Out of Stock" badges cleanly on product card images.
  */
 export function ProductStatusBadges({
   product,
@@ -49,16 +49,6 @@ export function ProductStatusBadges({
           );
         }
 
-        if (badge.type === "sale") {
-          return (
-            <span
-              key={badge.type}
-              className="bg-red-500 text-white text-[10px] sm:text-xs font-bold px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full shadow-xs"
-            >
-              {badge.label}
-            </span>
-          );
-        }
 
         if (badge.type === "new") {
           return (

@@ -74,20 +74,17 @@ export function CollectionHero({
         {subtitle}
       </p>
 
-      {/* Divider + Result Count — only rendered when DB data is available */}
+      {/* Result Count — only rendered when DB data is available */}
       {hasCounts && (
-        <div className="flex items-center gap-3 pt-2">
-          <div className="h-px flex-1 max-w-16 bg-slate-200" />
-          <p className="text-sm text-slate-400">
-            Showing{" "}
-            <span className="font-semibold text-slate-700">
-              {displayShowing}
-            </span>{" "}
-            of{" "}
-            <span className="font-semibold text-slate-700">{totalCount}</span>{" "}
-            {totalCount === 1 ? "product" : "products"}
-          </p>
-        </div>
+        <p className="text-sm text-slate-400 pt-1">
+          Showing{" "}
+          <span className="font-semibold text-slate-700">
+            {displayShowing}
+          </span>{" "}
+          of{" "}
+          <span className="font-semibold text-slate-700">{totalCount}</span>{" "}
+          {totalCount === 1 ? "product" : "products"}
+        </p>
       )}
     </div>
   );

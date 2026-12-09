@@ -3,7 +3,6 @@ import { Product } from "@/lib/types/product";
 export type ProductBadgeType =
   | "out_of_stock"
   | "low_stock"
-  | "sale"
   | "new"
   | "bestseller";
 
@@ -32,14 +31,6 @@ export function getProductBadges(product: Product): ProductBadgeInfo[] {
     });
   }
 
-  // 2. Sale Badge (If discount exists)
-  if (product.discount > 0) {
-    badges.push({
-      type: "sale",
-      label: `-${product.discount}%`,
-    });
-  }
-
   // 3. New Badge (Created within last 30 days, with valid date guard)
   if (product.createdAt) {
     const createdDate = new Date(product.createdAt).getTime();
@@ -63,5 +54,6 @@ export function getProductBadges(product: Product): ProductBadgeInfo[] {
     });
   }
 
-  return badges;
+  // Cap at 2 high-signal badges so product photos stay uncluttered
+  return badges.slice(0, 2);
 }

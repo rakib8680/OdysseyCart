@@ -28,20 +28,17 @@ export async function ProductCatalog({ params }: ProductCatalogProps) {
   return (
     <div className="space-y-6">
       {/* Result Count Indicator — streams in smoothly under the static hero header */}
-      <div className="-mt-4 mb-6 flex items-center gap-3">
-        <div className="h-px flex-1 max-w-16 bg-slate-200" />
-        <p className="text-sm text-slate-400">
-          Showing{" "}
-          <span className="font-semibold text-slate-700">
-            {result.products.length}
-          </span>{" "}
-          of{" "}
-          <span className="font-semibold text-slate-700">
-            {result.totalCount}
-          </span>{" "}
-          {result.totalCount === 1 ? "product" : "products"}
-        </p>
-      </div>
+      <p className="-mt-4 mb-6 text-sm text-slate-400">
+        Showing{" "}
+        <span className="font-semibold text-slate-700">
+          {result.products.length}
+        </span>{" "}
+        of{" "}
+        <span className="font-semibold text-slate-700">
+          {result.totalCount}
+        </span>{" "}
+        {result.totalCount === 1 ? "product" : "products"}
+      </p>
 
       {/* Client Component — controls URL filters, view mode & 2-column layout */}
       <ItemsFilter

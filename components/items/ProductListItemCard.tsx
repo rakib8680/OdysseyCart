@@ -53,9 +53,6 @@ export function ProductListItemCard({
     product.discount,
   );
 
-  const isLowStock = product.stockQuantity > 0 && product.stockQuantity <= 5;
-  const isOutOfStock = product.stockQuantity <= 0;
-
   return (
     <div className="group border border-slate-200/80 hover:border-slate-300 hover:shadow-md transition-all duration-200 rounded-xl bg-white overflow-hidden flex flex-row items-stretch h-40 sm:h-52">
       {/* 1. Left Image Container */}
@@ -105,21 +102,6 @@ export function ProductListItemCard({
               >
                 {product.category}
               </Badge>
-              {isOutOfStock ? (
-                <Badge
-                  variant="outline"
-                  className="bg-red-50 text-red-600 border-red-100 text-[10px] px-1.5 py-0"
-                >
-                  Out of Stock
-                </Badge>
-              ) : isLowStock ? (
-                <Badge
-                  variant="outline"
-                  className="bg-amber-50 text-amber-700 border-amber-100 text-[10px] px-1.5 py-0"
-                >
-                  Only {product.stockQuantity} Left
-                </Badge>
-              ) : null}
             </div>
 
             <Link
