@@ -17,10 +17,7 @@ export default function BasicInfoSection({
 }: BasicInfoSectionProps) {
   return (
     <div>
-      <h2 className="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
-        <span className="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-sm font-bold">
-          1
-        </span>
+      <h2 className="text-base font-semibold text-slate-900 pb-3 mb-6 border-b border-slate-100">
         Basic Information
       </h2>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

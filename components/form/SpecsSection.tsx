@@ -14,10 +14,7 @@ export default function SpecsSection({
 }: SpecsSectionProps) {
   return (
     <div>
-      <h2 className="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
-        <span className="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-sm font-bold">
-          3
-        </span>
+      <h2 className="text-base font-semibold text-slate-900 pb-3 mb-6 border-b border-slate-100">
         Specifications & Details
       </h2>
       <div className="space-y-6">

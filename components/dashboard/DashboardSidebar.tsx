@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useAuth } from "@/contexts/AuthContext";
+import { NavBrand } from "@/components/navbar/NavBrand";
 import { DashboardSidebarItem } from "./DashboardSidebarItem";
 import { UserAvatar } from "@/components/ui/UserAvatar";
 import { cn } from "@/lib/utils";
@@ -57,14 +58,7 @@ export function DashboardSidebar({
       )}
     >
       {/* ── Brand Logo ── */}
-      <Link href="/" className="flex items-center gap-2 px-3 py-1 mb-6">
-        <div className="w-8 h-8 bg-slate-900 rounded-lg flex items-center justify-center text-white font-bold text-sm">
-          O
-        </div>
-        <span className="text-base font-bold tracking-tight text-slate-900">
-          ODYSSEY CART
-        </span>
-      </Link>
+      <NavBrand className="px-3 mb-6" />
 
       {/* ── Contextual Section Label ── */}
       <div className="px-3 mb-2">
