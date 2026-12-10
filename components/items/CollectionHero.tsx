@@ -30,7 +30,7 @@ export function CollectionHero({
 }: CollectionHeroProps) {
   const title = activeCategory || "All Products";
   const subtitle = activeCategory
-    ? `Browse our curated ${activeCategory.toLowerCase()} selection.`
+    ? `Browse our ${activeCategory.toLowerCase()} selection.`
     : "Explore our premium selection of gear and accessories.";
 
   const hasCounts = totalCount !== undefined;
