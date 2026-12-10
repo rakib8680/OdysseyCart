@@ -27,6 +27,7 @@ export function DashboardHeader({
   const { user } = useAuth();
   const pathname = usePathname();
   const isAdmin = pathname.startsWith("/admin");
+  const theme = isAdmin ? ADMIN_THEME : ACCOUNT_THEME;
 
   // On root dashboard pages (/admin, /account) breadcrumbs return null,
   // so we show the title as a fallback label.
@@ -67,7 +68,7 @@ export function DashboardHeader({
           <span
             className={cn(
               "text-[9px] font-bold uppercase tracking-wider",
-              isAdmin ? "text-indigo-600" : "text-emerald-600",
+              theme.activeText,
             )}
           >
             {isAdmin ? "Admin" : "Customer"}

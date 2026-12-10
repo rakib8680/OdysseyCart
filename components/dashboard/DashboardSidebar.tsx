@@ -49,14 +49,7 @@ export function DashboardSidebar({
   const BottomIcon = bottomAction.icon;
 
   return (
-    <aside
-      className={cn(
-        "flex flex-col h-full w-[260px] bg-white border-r p-4 transition-all duration-300",
-        isAdmin
-          ? "border-r-indigo-100 border-l-4 border-l-indigo-600"
-          : "border-r-slate-200 border-l-0",
-      )}
-    >
+    <aside className="flex flex-col h-full w-[260px] bg-white border-r border-slate-200 p-4 transition-all duration-300">
       {/* ── Brand Logo ── */}
       <NavBrand className="px-3 mb-6" />
 

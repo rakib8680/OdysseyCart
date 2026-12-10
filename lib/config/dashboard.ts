@@ -78,8 +78,8 @@ export const ACCOUNT_THEME: DashboardTheme = {
 
 export const ADMIN_THEME: DashboardTheme = {
   name: "admin",
-  activeBg: "bg-indigo-50 text-indigo-700 shadow-sm",
-  activeText: "text-indigo-700",
-  activeIcon: "text-indigo-600",
-  badgeBg: "bg-indigo-100 text-indigo-800 border-indigo-200",
+  activeBg: "bg-slate-900 text-white shadow-sm",
+  activeText: "text-slate-900",
+  activeIcon: "text-white",
+  badgeBg: "bg-slate-900 text-white border-slate-900",
 };
