@@ -46,7 +46,7 @@ export function NewsletterCTA() {
               </h2>
               <p className="text-xl text-slate-400 mb-0">
                 Subscribe to our private newsletter to receive early access to
-                new curated drops and{" "}
+                new releases and{" "}
                 <span className="text-emerald-400 font-semibold">10% off</span>{" "}
                 your first order.
               </p>
